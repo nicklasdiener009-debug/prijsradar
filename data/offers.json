@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-24T15:47:32.694Z",
+ "updatedAt": "2026-11-25T15:31:11.824Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "Robotstofzuiger met dweilfunctie",
@@ -137,8 +137,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "Courgette",
@@ -462,8 +462,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "Nutella",
@@ -946,8 +946,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "Oral-B tandpasta",
@@ -1318,8 +1318,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "Chocomel of Fristi",
@@ -1522,8 +1522,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [
     {
      "title": "SanLucar mandarijnen",
@@ -1559,55 +1559,44 @@
      "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/22"
     },
     {
-     "title": "Kinder of",
-     "mechanism": "Op=op",
-     "page": 23,
-     "validFrom": "2026-11-25",
-     "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/23"
-    },
-    {
-     "title": "Taartschep",
-     "mechanism": "Van 34,99 voor 21,99",
-     "price": 21.99,
-     "was": 34.99,
-     "size": "1 stuk",
-     "page": 25,
-     "validFrom": "2026-11-25",
-     "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/25"
-    },
-    {
      "title": "Red Band",
      "mechanism": "Op=op",
-     "page": 26,
+     "page": 24,
      "validFrom": "2026-11-25",
      "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/26"
+     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/24"
     },
     {
      "title": "Lay's flat of",
      "mechanism": "Op=op",
-     "page": 26,
+     "page": 24,
      "validFrom": "2026-11-25",
      "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/26"
+     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/24"
     },
     {
      "title": "Grand Sud",
      "mechanism": "25% korting",
-     "page": 26,
+     "page": 24,
      "validFrom": "2026-11-25",
      "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/26"
+     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/24"
     },
     {
      "title": "Herfst- of Winterbier",
      "mechanism": "25% korting",
-     "page": 26,
+     "page": 24,
      "validFrom": "2026-11-25",
      "validUntil": "2026-12-01",
-     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/26"
+     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/24"
+    },
+    {
+     "title": "Kinder of",
+     "mechanism": "Op=op",
+     "page": 25,
+     "validFrom": "2026-11-25",
+     "validUntil": "2026-12-01",
+     "url": "https://view.publitas.com/hoogvliet/folder_2026_48/page/25"
     },
     {
      "title": "Heineken",
@@ -1688,135 +1677,135 @@
     "pages": [
      {
       "n": 1,
-      "image": "https://view.publitas.com/19292/3540773/pages/5fa3ed6c-ea33-46c8-974c-5f06be8b6912-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/e0b1bf7f-be5f-4999-9340-56739d993deb-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.publitas.com/19292/3540773/pages/3c70376d-29df-49f8-a399-41e1561342de-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/84002239-56e7-443d-90c5-8306a8421dab-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.publitas.com/19292/3540773/pages/78b95863-2e3e-46bf-b3b7-55c2c172b14c-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/272e26b4-41e6-4ef9-a944-d9bf249f978d-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.publitas.com/19292/3540773/pages/a2fd75ae-7348-428f-8de5-e3700340be96-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/c22e0a02-39dd-4953-95ed-5d20c029053a-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://view.publitas.com/19292/3540773/pages/ba98aa6e-a69d-41ca-a54a-007a25ec46e6-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/4c2182e0-9a6b-4dd7-9cc0-21a0c554af52-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://view.publitas.com/19292/3540773/pages/b62e052f-430a-4d9e-a345-bfbea1297a63-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/406909bc-8c3c-4c7b-9858-03edc4999ad9-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://view.publitas.com/19292/3540773/pages/11374dc9-51f3-4ed3-a523-2e6384e15800-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/cff43ea0-2022-4dde-bbdc-9f88ca8af2c9-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://view.publitas.com/19292/3540773/pages/6c881a5a-20ae-451f-99a5-6424718670f3-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/5a9d0a03-1a9a-46a7-9dad-0cd952f5e983-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://view.publitas.com/19292/3540773/pages/d917d54f-63f8-4187-8003-14442164830d-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/424f2d35-ca3a-45de-b186-2cdec47b921f-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://view.publitas.com/19292/3540773/pages/5b9c04dd-0e14-4c96-8d94-024c4c21dca5-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/c555f8ff-3d60-4619-8a10-f8ca9c9d447c-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://view.publitas.com/19292/3540773/pages/ea425dbb-b869-4db0-8732-33786973668f-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/bc34f984-6f56-43c8-a3d6-9f25b2bcc499-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://view.publitas.com/19292/3540773/pages/d426669d-e4b7-402f-b8f4-ccf4cdf158d0-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/9a57f0d9-f69a-4dda-a952-0a2135d15464-at600.jpg"
      },
      {
       "n": 13,
-      "image": "https://view.publitas.com/19292/3540773/pages/81d06a20-40e6-4868-a0c2-79678fca4199-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/74d1d1b7-0277-4a39-ba15-56fb4ed17013-at600.jpg"
      },
      {
       "n": 14,
-      "image": "https://view.publitas.com/19292/3540773/pages/cdafbcdb-94e9-4fe9-9151-136f659a92b3-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/30befa9a-7cbc-4180-b81c-70ae22afe4cd-at600.jpg"
      },
      {
       "n": 15,
-      "image": "https://view.publitas.com/19292/3540773/pages/69c8fdc6-ef59-4d70-991a-fe29282bbcdf-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/483efbaf-6410-415d-bb50-1d478118c634-at600.jpg"
      },
      {
       "n": 16,
-      "image": "https://view.publitas.com/19292/3540773/pages/b4564390-d716-4f7e-9283-643e5d6083b8-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/72e98cf9-0bb6-44e9-b84d-7dadc31d1abb-at600.jpg"
      },
      {
       "n": 17,
-      "image": "https://view.publitas.com/19292/3540773/pages/ca95acf9-a569-4cfe-a313-8048de504d03-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/614b1939-58af-4897-a565-f66809e68740-at600.jpg"
      },
      {
       "n": 18,
-      "image": "https://view.publitas.com/19292/3540773/pages/073fbde1-4555-414d-b0ff-246588a3e4fe-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/859e96c3-6dfe-4c34-989e-8ab9109e49eb-at600.jpg"
      },
      {
       "n": 19,
-      "image": "https://view.publitas.com/19292/3540773/pages/ae449e8c-fc43-460e-a1a2-fbbdc74ec247-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/7ae0abe1-343f-40fe-b2c8-09d5e861e872-at600.jpg"
      },
      {
       "n": 20,
-      "image": "https://view.publitas.com/19292/3540773/pages/0ce67659-e46d-4421-9b72-f50b1e553424-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/75f7a303-8e90-4064-9645-306c4f094c86-at600.jpg"
      },
      {
       "n": 21,
-      "image": "https://view.publitas.com/19292/3540773/pages/f3bd1e49-992e-455e-8fad-808d4445d827-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/56d50960-ead4-489a-aec2-28164ebee151-at600.jpg"
      },
      {
       "n": 22,
-      "image": "https://view.publitas.com/19292/3540773/pages/5dbe4253-e00b-40e0-a0b3-c5f9806d080e-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/45dfd96e-f0e5-4a12-8231-c5eae424e2d8-at600.jpg"
      },
      {
       "n": 23,
-      "image": "https://view.publitas.com/19292/3540773/pages/f09fcf21-54e8-4481-b391-bdfbaaffd9af-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/007a1e92-2e64-430f-a2db-e98ecbdf95cb-at600.jpg"
      },
      {
       "n": 24,
-      "image": "https://view.publitas.com/19292/3540773/pages/032e32e1-5a79-4a8b-9005-86db0691c801-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/089d5af0-6828-4ccd-a018-050056fa01f5-at600.jpg"
      },
      {
       "n": 25,
-      "image": "https://view.publitas.com/19292/3540773/pages/02f6b078-e7e4-4f6a-b480-39fb8ed7ca30-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/7b2db1a6-90bb-434a-a24a-8438dc6f9b11-at600.jpg"
      },
      {
       "n": 26,
-      "image": "https://view.publitas.com/19292/3540773/pages/6584f659-2e32-4d41-9db2-7f9f835914a0-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/fc6c7738-3f4d-4d3f-b0a9-9a0bb67b16ca-at600.jpg"
      },
      {
       "n": 27,
-      "image": "https://view.publitas.com/19292/3540773/pages/6daccde7-ba63-4ddd-be85-38c858e04c8c-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/f263241c-e0d3-4f6d-8e6b-940d13170148-at600.jpg"
      },
      {
       "n": 28,
-      "image": "https://view.publitas.com/19292/3540773/pages/f5de19d7-5b99-4bd2-8af7-3a0fcda1044a-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/ca9bd977-a146-4e69-baa8-de16c89792ad-at600.jpg"
      },
      {
       "n": 29,
-      "image": "https://view.publitas.com/19292/3540773/pages/c93c47cc-0830-4207-86fd-da4d10947ddc-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/7e3d667b-b081-4438-9db5-19b7e4d013b1-at600.jpg"
      },
      {
       "n": 30,
-      "image": "https://view.publitas.com/19292/3540773/pages/18b4506f-adc2-429d-8c96-9f2ec1d255d2-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/f915bed4-8592-48f7-99a5-4a94bf916d5f-at600.jpg"
      },
      {
       "n": 31,
-      "image": "https://view.publitas.com/19292/3540773/pages/f31a7c0a-0946-489f-981d-baa9132766f6-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/44b402c5-ca04-45cb-a9b1-38f1e0e452e0-at600.jpg"
      },
      {
       "n": 32,
-      "image": "https://view.publitas.com/19292/3540773/pages/7e09c128-58fc-4acc-9449-27ebd27686bf-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/2567c2ff-de73-4cda-a0e2-4ee8440612dd-at600.jpg"
      },
      {
       "n": 33,
-      "image": "https://view.publitas.com/19292/3540773/pages/76ae616d-258d-4443-9d8e-b2c5ed6d2a4e-at600.jpg"
+      "image": "https://view.publitas.com/19292/3540773/pages/58ac3048-c982-401a-92f6-2a09b204b5e1-at600.jpg"
      }
     ],
     "validFrom": "2026-11-25",
@@ -1825,8 +1814,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
-   "fetchedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
+   "fetchedAt": "2026-11-25T15:31:11.824Z",
    "offers": [],
    "folder": {
     "url": "https://view.publitas.com/ekoplaza/udea-weekfolder-47-agf-9361d/page/1",
@@ -1854,14 +1843,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-11-24T15:47:32.694Z",
+   "checkedAt": "2026-11-25T15:31:11.824Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
