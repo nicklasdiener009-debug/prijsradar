@@ -1,144 +1,68 @@
 {
- "updatedAt": "2026-11-26T15:05:37.646Z",
+ "updatedAt": "2026-11-27T14:58:16.811Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
-     "title": "Robotstofzuiger met dweilfunctie",
-     "mechanism": "Gratis",
+     "title": "Ook verkrijgbaar",
+     "mechanism": "10% korting",
      "page": 2,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/2"
+     "url": "https://folder.ah.nl/voordeelshop-folder-week-49-2026/page/2"
     },
     {
-     "title": "Beveiligingscamera",
-     "mechanism": "Gratis",
+     "title": "De adviesprijs is de door de leverancier aanbevolen verkoopprijs.",
+     "mechanism": "31% korting",
      "page": 3,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/3"
+     "url": "https://folder.ah.nl/voordeelshop-folder-week-49-2026/page/3"
     },
     {
-     "title": "Dubbele airfryer",
-     "mechanism": "Gratis",
-     "size": "NA150/00 – 2 lades van 3.55 liter",
-     "page": 4,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/4"
-    },
-    {
-     "title": "DEAL DEAL",
-     "mechanism": "Gratis",
-     "page": 6,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/6"
-    },
-    {
-     "title": "Inclusief",
-     "mechanism": "Gratis",
-     "page": 8,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/8"
-    },
-    {
-     "title": "Multifunctionele trainingsbank",
-     "mechanism": "Gratis",
-     "page": 10,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/10"
-    },
-    {
-     "title": "Verzwaringsknuffel",
-     "mechanism": "Gratis",
-     "size": "2 kg",
-     "page": 12,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/12"
-    },
-    {
-     "title": "Naalden gemaakt van",
-     "mechanism": "Gratis",
-     "page": 14,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/14"
+     "title": "Pizzarette 6-persoons met",
+     "mechanism": "30% korting",
+     "page": 5,
+     "url": "https://folder.ah.nl/voordeelshop-folder-week-49-2026/page/5"
     }
    ],
    "folder": {
-    "url": "https://folder.ah.nl/voordeelshop-folder-week-48-2026/page/1",
+    "url": "https://folder.ah.nl/voordeelshop-folder-week-49-2026/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://folder.ah.nl/15958/3551759/pages/fe5a51a4-bdb5-4aaf-ae4f-4acdc65829d0-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/a7ee7d45-43f1-4338-b589-aa06abad17b2-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://folder.ah.nl/15958/3551759/pages/1a7c555d-3ea3-4fd5-8a15-356dea151b59-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/96e350e9-68ee-447e-af62-8d5fcf85ccbc-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://folder.ah.nl/15958/3551759/pages/3cf2dbbc-3604-47ed-816d-094cd514e414-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/af7ac7af-f368-4128-88cf-e7f235c35182-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://folder.ah.nl/15958/3551759/pages/2652df08-f898-4bff-afbd-9a28e2ddf006-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/6606b97f-06c5-4c97-bd65-c7d94e09967a-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://folder.ah.nl/15958/3551759/pages/129bd88b-5501-404d-980b-540d001da656-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/43810433-19d7-4b47-890d-7d2a6107ad17-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://folder.ah.nl/15958/3551759/pages/54dcfec6-7135-415d-9fab-a771d3e41a4a-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/2608b3fe-f2df-40a1-b867-464e1054dcf3-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://folder.ah.nl/15958/3551759/pages/6d9a098f-beee-4d55-a4c4-bbdbb45d1719-at600.jpg"
-     },
-     {
-      "n": 8,
-      "image": "https://folder.ah.nl/15958/3551759/pages/92359bc4-06f1-44a6-b09c-7a119ad74124-at600.jpg"
-     },
-     {
-      "n": 9,
-      "image": "https://folder.ah.nl/15958/3551759/pages/ff38b21f-1610-4e7f-9b4c-9851444a4cfb-at600.jpg"
-     },
-     {
-      "n": 10,
-      "image": "https://folder.ah.nl/15958/3551759/pages/cb17d1c0-7164-4a4d-bf75-0d617c88d45f-at600.jpg"
-     },
-     {
-      "n": 11,
-      "image": "https://folder.ah.nl/15958/3551759/pages/22626d08-4767-43eb-9128-bd1c87b46e1b-at600.jpg"
-     },
-     {
-      "n": 12,
-      "image": "https://folder.ah.nl/15958/3551759/pages/eb0b5c50-42f6-458d-a8e0-340fcc34524f-at600.jpg"
-     },
-     {
-      "n": 13,
-      "image": "https://folder.ah.nl/15958/3551759/pages/bf6498fd-5173-4e77-b58b-dc0684793300-at600.jpg"
-     },
-     {
-      "n": 14,
-      "image": "https://folder.ah.nl/15958/3551759/pages/dae83854-9933-4b06-b10c-093e9036cfe3-at600.jpg"
-     },
-     {
-      "n": 15,
-      "image": "https://folder.ah.nl/15958/3551759/pages/33a9a80b-ced9-4ef8-834e-7cd6184bbd23-at600.jpg"
-     },
-     {
-      "n": 16,
-      "image": "https://folder.ah.nl/15958/3551759/pages/e9ae17ad-1b27-4495-aaab-e49f3c6ba741-at600.jpg"
-     },
-     {
-      "n": 17,
-      "image": "https://folder.ah.nl/15958/3551759/pages/078b6d67-0d0c-43b0-a007-cfbbb5981403-at600.jpg"
-     },
-     {
-      "n": 18,
-      "image": "https://folder.ah.nl/15958/3551759/pages/6214726e-fa42-4b6a-bccf-23f09def7f44-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3577203/pages/9b6c1584-12ab-4c99-bb4c-e2dc8154f535-at600.jpg"
      }
     ]
    }
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
      "title": "Courgette",
@@ -297,163 +221,163 @@
     "pages": [
      {
       "n": 1,
-      "image": "https://view.publitas.com/171/3552289/pages/f47e718d-833e-4e61-b5d1-bc83611241d9-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/8c4c4c29-001c-4d39-9af1-b9127a2cc8f9-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.publitas.com/171/3552289/pages/1f847f61-b479-4ca2-ba50-fd364616fd3c-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/b47bd030-772f-40dd-8cc6-bcd325fc5b03-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.publitas.com/171/3552289/pages/3125e817-e947-42f2-86f5-c85c38166c87-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/88e8eb1d-73a5-4ee9-bc7b-bf1ce2e286f4-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.publitas.com/171/3552289/pages/15ec860f-f959-4bed-b48e-a093281a97ec-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/e3635816-f5d3-4c9d-b064-4d217adea234-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://view.publitas.com/171/3552289/pages/dc08a25a-3e14-4abf-8c5b-6bcf45a2f46b-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/c5f51363-b8d0-4bc2-a3be-6dcba0efd365-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://view.publitas.com/171/3552289/pages/561e9d19-e4ad-4757-a118-6dd3234e80ad-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/fcca02fb-4636-43c2-bc5c-1170b14250da-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://view.publitas.com/171/3552289/pages/1e71ed2b-9796-4331-9d05-42fa3d597b18-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/f4c219cd-01c0-4b87-ae60-a5069c4b911d-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://view.publitas.com/171/3552289/pages/dd180a24-0f42-478f-8285-5bcb0f3a1b87-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/83a5d90e-0bfa-435d-ac16-2a997168cde2-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://view.publitas.com/171/3552289/pages/d1cefe85-1d18-4e80-9d7b-2711678ceca4-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/a229804b-f098-4945-b181-d65753d1360c-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://view.publitas.com/171/3552289/pages/2585cd57-7ea7-40af-801b-d612a1f8414d-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/f15ca5bd-fcb7-46ac-9523-6c912b003d32-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://view.publitas.com/171/3552289/pages/f9d24907-eb97-4449-b22c-b2e6a91cbffc-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/82bca3b3-4f07-4b0b-a501-4ccc5b2d9f3a-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://view.publitas.com/171/3552289/pages/44995aa8-307f-4f5e-b859-1c6fb0d6aeef-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/990be479-5429-4063-af74-93b061c37785-at600.jpg"
      },
      {
       "n": 13,
-      "image": "https://view.publitas.com/171/3552289/pages/01a06e29-9a2e-4aef-a602-d70386ff944f-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/49160b2d-128c-48a5-90d1-e490501826ec-at600.jpg"
      },
      {
       "n": 14,
-      "image": "https://view.publitas.com/171/3552289/pages/ed648e71-62ed-44a0-889d-3c3faddd76a0-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/f213538e-1cc0-4ade-bf23-c20ca3992d99-at600.jpg"
      },
      {
       "n": 15,
-      "image": "https://view.publitas.com/171/3552289/pages/ce8f4c52-bd94-46a5-8b89-64e9aeb28339-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/4c481f2c-db55-4918-9327-b7144a47a123-at600.jpg"
      },
      {
       "n": 16,
-      "image": "https://view.publitas.com/171/3552289/pages/9dec9df0-2ed0-468d-be7e-b141b32067d4-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/fdca9788-159f-4ee3-a93c-c53f728c6570-at600.jpg"
      },
      {
       "n": 17,
-      "image": "https://view.publitas.com/171/3552289/pages/7373b478-3a31-4cc4-920c-4820f619173b-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/44a3fdb8-3db6-4c52-80a5-43d74cf1fd55-at600.jpg"
      },
      {
       "n": 18,
-      "image": "https://view.publitas.com/171/3552289/pages/5309e335-8944-4430-b3e7-12b422eadd0b-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/d283c9b2-6c54-45d3-930f-fc680c866f24-at600.jpg"
      },
      {
       "n": 19,
-      "image": "https://view.publitas.com/171/3552289/pages/122c40da-09b1-43af-8e65-751d89e7cb66-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/638232da-b8f5-4cab-854a-9fb40ed9205d-at600.jpg"
      },
      {
       "n": 20,
-      "image": "https://view.publitas.com/171/3552289/pages/21e978bf-a7af-453c-8e1c-aa9c390ab4df-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/6b08bb17-28d0-41d0-88b3-848e1f3bd2f7-at600.jpg"
      },
      {
       "n": 21,
-      "image": "https://view.publitas.com/171/3552289/pages/e2e7668f-c441-45ea-a539-96b36854b70f-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/36b76e33-8003-4e53-971b-84529be23d7f-at600.jpg"
      },
      {
       "n": 22,
-      "image": "https://view.publitas.com/171/3552289/pages/b657a610-9ed5-4808-8587-afe43c1728b5-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/fc6baff3-a1f4-4840-af8c-e0f0f3cfc16e-at600.jpg"
      },
      {
       "n": 23,
-      "image": "https://view.publitas.com/171/3552289/pages/6e792659-a29b-4345-a5be-e4948d572bdf-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/fbfb5f8d-690c-4401-b394-745174f4efbe-at600.jpg"
      },
      {
       "n": 24,
-      "image": "https://view.publitas.com/171/3552289/pages/007cc5a3-63bd-497a-8cf2-afe0fc5d239d-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/5d1339a4-5440-46f3-873d-00fd8a47424e-at600.jpg"
      },
      {
       "n": 25,
-      "image": "https://view.publitas.com/171/3552289/pages/1ecd1d6f-164a-4757-9e96-e9bee197a0ff-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/a4c3c515-7bf3-49de-aea6-2f57c04cc41d-at600.jpg"
      },
      {
       "n": 26,
-      "image": "https://view.publitas.com/171/3552289/pages/5daf0c92-4ca0-4ed1-b80b-0f73a855ff33-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/f02bbbc3-09ff-4810-b103-86738166743b-at600.jpg"
      },
      {
       "n": 27,
-      "image": "https://view.publitas.com/171/3552289/pages/57e238e2-9398-4fe7-a32b-6819b7625fae-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/4035703f-43d8-4a78-94e9-12381a398008-at600.jpg"
      },
      {
       "n": 28,
-      "image": "https://view.publitas.com/171/3552289/pages/c6e6f637-3b64-4a6c-8940-55daf88c28f8-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/b6ff0c37-5b7e-4f32-92f2-791bae206399-at600.jpg"
      },
      {
       "n": 29,
-      "image": "https://view.publitas.com/171/3552289/pages/d4d4a2b2-14ae-46d7-be90-285b22fe3d84-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/de91b655-b879-4e00-8489-4bc4c0f47839-at600.jpg"
      },
      {
       "n": 30,
-      "image": "https://view.publitas.com/171/3552289/pages/69ada2b2-6620-4853-9067-9627a0a230b4-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/0f1d4a5f-454f-4331-9d21-6110898b751c-at600.jpg"
      },
      {
       "n": 31,
-      "image": "https://view.publitas.com/171/3552289/pages/a8363697-7999-43cb-9ecb-a52519034965-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/efc11233-d4bc-4c01-9293-2fd9d650e9e4-at600.jpg"
      },
      {
       "n": 32,
-      "image": "https://view.publitas.com/171/3552289/pages/2547a20e-df52-41a7-9224-42bb84f52aaf-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/d7a5b022-6840-45fa-a02b-547b7788119d-at600.jpg"
      },
      {
       "n": 33,
-      "image": "https://view.publitas.com/171/3552289/pages/e564e424-2588-4a58-a6a4-4d9981abd568-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/0dbebb54-19ca-465d-8e1d-799cc493e431-at600.jpg"
      },
      {
       "n": 34,
-      "image": "https://view.publitas.com/171/3552289/pages/cd82924b-f947-4770-a538-d5b47755a4ee-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/99fc5ff0-4404-40df-ace1-7f66b08712cd-at600.jpg"
      },
      {
       "n": 35,
-      "image": "https://view.publitas.com/171/3552289/pages/9d882689-2f34-4507-b5db-8d32c94d0eba-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/24147e1b-85e6-40f8-b6b0-56a615d6e0c1-at600.jpg"
      },
      {
       "n": 36,
-      "image": "https://view.publitas.com/171/3552289/pages/8a2d2187-4d0d-4f96-820a-80a69e49ec51-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/fe105164-c9f9-4f45-923e-6596a8609a69-at600.jpg"
      },
      {
       "n": 37,
-      "image": "https://view.publitas.com/171/3552289/pages/d471797d-c8be-449b-85c0-741a12c95ddb-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/21e43a07-74e8-486c-a26c-dd5ce1019ae8-at600.jpg"
      },
      {
       "n": 38,
-      "image": "https://view.publitas.com/171/3552289/pages/b77584f1-8d11-489b-adbf-bcf7bbf83d70-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/66f66809-b72e-4c5e-a15d-e113f1895b97-at600.jpg"
      },
      {
       "n": 39,
-      "image": "https://view.publitas.com/171/3552289/pages/ed5c5e22-33b0-4399-ac9b-bc5e53ae25b4-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/e72d3698-bd23-4266-9394-c4be2db00cdd-at600.jpg"
      },
      {
       "n": 40,
-      "image": "https://view.publitas.com/171/3552289/pages/0fc95818-3fcf-4ab4-9928-d3e4e3fa65cf-at600.jpg"
+      "image": "https://view.publitas.com/171/3552289/pages/e423cbcc-b9bf-43f3-b3ee-b4d17497a2c8-at600.jpg"
      }
     ],
     "validFrom": "2026-11-25",
@@ -462,499 +386,516 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
-     "title": "Café Nova",
+     "title": "Coca-Cola, Fanta,",
+     "mechanism": "Op=op",
+     "page": 1,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/1"
+    },
+    {
+     "title": "Gourmet Mini's",
+     "mechanism": "Op=op",
+     "page": 1,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/1"
+    },
+    {
+     "title": "Princes",
+     "mechanism": "Op=op",
+     "price": 6.99,
+     "page": 4,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/4"
+    },
+    {
+     "title": "Hak Groente",
      "mechanism": "Gratis",
-     "page": 3,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/3"
-    },
-    {
-     "title": "Slagroomof Mokkaschnitte",
-     "mechanism": "Van 9,98 voor 4,99",
-     "price": 4.99,
-     "was": 9.98,
-     "page": 3,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/3"
-    },
-    {
-     "title": "Blauwe",
-     "mechanism": "Gratis",
-     "price": 4.29,
-     "page": 3,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/3"
-    },
-    {
-     "title": "Versgesneden",
-     "mechanism": "Op=op",
-     "page": 4,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/4"
-    },
-    {
-     "title": "Firat Turkse",
-     "mechanism": "Op=op",
-     "price": 3.99,
-     "page": 4,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/4"
-    },
-    {
-     "title": "Sushi Box",
-     "mechanism": "Op=op",
-     "price": 10.99,
-     "page": 4,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/4"
-    },
-    {
-     "title": "GULDEN HOEVE",
-     "mechanism": "Op=op",
-     "price": 10.99,
+     "price": 3.49,
      "page": 5,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/5"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/5"
     },
     {
-     "title": "Nutella",
-     "mechanism": "Van 3,99 voor 3,89",
-     "price": 3.89,
+     "title": "Bree of",
+     "mechanism": "Gratis",
+     "price": 2.49,
+     "was": 4.98,
+     "page": 5,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/5"
+    },
+    {
+     "title": "DORITOS SWEET CHILI 170 GRAM",
+     "mechanism": "Van 2,99 voor 0,98",
+     "price": 0.98,
+     "was": 2.99,
+     "size": "GESNEDEN UIEN 300 GRAM",
+     "page": 7,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/7"
+    },
+    {
+     "title": "DORITOS SWEET CHILI 170 GRAM",
+     "mechanism": "Van 7,49 voor 1,79",
+     "price": 1.79,
+     "was": 7.49,
+     "size": "JUMBO GESNEDEN UIEN 300 GRAM",
+     "page": 7,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/7"
+    },
+    {
+     "title": "DORITOS SWEET CHILI 170 GRAM",
+     "mechanism": "Van 6,79 voor 1,79",
+     "price": 1.79,
+     "was": 6.79,
+     "size": "AH GESNEDEN UIEN 300 GRAM",
+     "page": 7,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/7"
+    },
+    {
+     "title": "Biefstuk",
+     "mechanism": "Van 3,99 voor 3,80",
+     "price": 3.8,
      "was": 3.99,
+     "page": 11,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/11"
+    },
+    {
+     "title": "Mini Bladerdeeghapjes",
+     "mechanism": "Op=op",
      "page": 13,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/13"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/13"
+    },
+    {
+     "title": "Mini",
+     "mechanism": "Op=op",
+     "price": 4.99,
+     "page": 13,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/13"
+    },
+    {
+     "title": "Olijven",
+     "mechanism": "Van 11,49 voor 3,49",
+     "price": 3.49,
+     "was": 11.49,
+     "page": 13,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/13"
+    },
+    {
+     "title": "Smaeckvol",
+     "mechanism": "Op=op",
+     "page": 15,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/15"
     },
     {
      "title": "DIEPVRIES",
-     "mechanism": "51% korting",
-     "price": 3.09,
-     "page": 14,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/14"
-    },
-    {
-     "title": "Perssinaasappelen",
-     "mechanism": "74% korting",
-     "price": 2.39,
-     "page": 14,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/14"
-    },
-    {
-     "title": "Quaker",
-     "mechanism": "Gratis",
-     "price": 1.99,
-     "page": 15,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/15"
-    },
-    {
-     "title": "Noordwoudse",
      "mechanism": "Op=op",
+     "price": 9.99,
      "page": 15,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/15"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/15"
     },
     {
-     "title": "Coca-Cola",
+     "title": "Dr. Oetker",
      "mechanism": "Op=op",
-     "price": 2.99,
      "page": 16,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/16"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/16"
     },
     {
-     "title": "M.u.v. Kleenex Maxipack",
-     "mechanism": "Gratis",
-     "page": 20,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/20"
-    },
-    {
-     "title": "Nalys",
-     "mechanism": "Op=op",
-     "price": 10.99,
-     "was": 26.37,
-     "page": 20,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/20"
-    },
-    {
-     "title": "Douchegel of",
-     "mechanism": "Gratis",
-     "page": 20,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/20"
-    },
-    {
-     "title": "Robijn",
-     "mechanism": "Gratis",
-     "page": 21,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/21"
-    },
-    {
-     "title": "Luxe",
+     "title": "Indische",
      "mechanism": "Van 4,99 voor 3,99",
      "price": 3.99,
      "was": 4.99,
+     "page": 20,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/20"
+    },
+    {
+     "title": "Lees meer!",
+     "mechanism": "78% korting",
+     "page": 21,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/21"
+    },
+    {
+     "title": "Daily Cook",
+     "mechanism": "76% korting",
+     "page": 21,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/21"
+    },
+    {
+     "title": "Daily Cook Ceramic",
+     "mechanism": "73% korting",
+     "page": 21,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/21"
+    },
+    {
+     "title": "Daily Cook",
+     "mechanism": "62% korting",
+     "page": 21,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/21"
+    },
+    {
+     "title": "Deepblue",
+     "mechanism": "Op=op",
      "page": 22,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/22"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/22"
     },
     {
-     "title": "Versgebakken",
-     "mechanism": "Op=op",
-     "price": 1.49,
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Verse Witte of Volkoren",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Uniekaas",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Scharreleieren",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Bananen",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Echte Boter",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Konings",
-     "mechanism": "Op=op",
-     "page": 25,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/25"
-    },
-    {
-     "title": "Muffins Red",
+     "title": "Milka Chocomini's",
      "mechanism": "Op=op",
      "price": 1.99,
-     "page": 28,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/28"
+     "size": "Melk of Wit. Pak 150",
+     "page": 22,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/22"
     },
     {
-     "title": "Slagers Filet",
-     "mechanism": "Van 2,99 voor 1,99",
-     "price": 1.99,
-     "was": 2.99,
-     "page": 30,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/30"
+     "title": "Olvarit Potjes",
+     "mechanism": "Op=op",
+     "price": 1.39,
+     "was": 1.45,
+     "page": 22,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/22"
     },
     {
-     "title": "Lay's Chips",
+     "title": "Santa Maria",
+     "mechanism": "Van 2,15 voor 1,61",
+     "price": 1.61,
+     "was": 2.15,
+     "page": 23,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/23"
+    },
+    {
+     "title": "Taksi,",
+     "mechanism": "Op=op",
+     "page": 26,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/26"
+    },
+    {
+     "title": "Libresse",
      "mechanism": "Gratis",
-     "page": 38,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/38"
+     "price": 3.79,
+     "was": 7.58,
+     "page": 28,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/28"
     },
     {
-     "title": "Barebells",
-     "mechanism": "Van 10,50 voor 0,99",
-     "price": 0.99,
-     "was": 10.5,
-     "page": 38,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/38"
+     "title": "Dreft",
+     "mechanism": "Gratis",
+     "page": 28,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/28"
     },
     {
-     "title": "Tony's",
+     "title": "Page Compleet Schoon Toiletpapier",
      "mechanism": "Op=op",
-     "price": 2.49,
-     "page": 39,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/39"
+     "price": 11.15,
+     "size": "Pak 16 rollen",
+     "page": 28,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/28"
     },
     {
-     "title": "Jopen",
+     "title": "Lenor",
+     "mechanism": "Gratis",
+     "page": 29,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/29"
+    },
+    {
+     "title": "Kies & Mix",
      "mechanism": "Op=op",
-     "price": 1.99,
-     "page": 39,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/39"
+     "page": 32,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/32"
     },
     {
-     "title": "G'woon",
-     "mechanism": "Van 4,99 voor 2,45",
-     "price": 2.45,
-     "was": 4.99,
-     "page": 39,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/39"
-    },
-    {
-     "title": "Lipton Green Tea",
+     "title": "Kerstster in",
      "mechanism": "Op=op",
-     "page": 40,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/40"
+     "price": 7.99,
+     "page": 32,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/32"
     },
     {
-     "title": "Daily Chef",
+     "title": "Amaryllis",
      "mechanism": "Op=op",
-     "page": 40,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/40"
+     "price": 7.99,
+     "page": 32,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/32"
     },
     {
-     "title": "Colgate",
+     "title": "Kerstman met",
      "mechanism": "Op=op",
-     "page": 40,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/40"
+     "price": 12.99,
+     "page": 32,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/32"
     },
     {
-     "title": "Oreo Koek",
+     "title": "Amaryllis",
+     "mechanism": "Van 9,99 voor 6,99",
+     "price": 6.99,
+     "was": 9.99,
+     "page": 32,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/32"
+    },
+    {
+     "title": "Kerststuk",
      "mechanism": "Op=op",
-     "price": 1.99,
-     "page": 40,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/40"
+     "page": 33,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/33"
     },
     {
-     "title": "Kalanchoe",
-     "mechanism": "Op=op",
-     "price": 3.99,
-     "was": 7.99,
-     "page": 41,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/41"
-    },
-    {
-     "title": "Helleborus",
-     "mechanism": "Op=op",
-     "price": 6.98,
-     "page": 41,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/41"
-    },
-    {
-     "title": "Amaryllisbol",
-     "mechanism": "Op=op",
-     "price": 9.99,
-     "page": 41,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/41"
-    },
-    {
-     "title": "Vlinderorchidee",
-     "mechanism": "Op=op",
-     "price": 9.99,
-     "page": 41,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/41"
-    },
-    {
-     "title": "IJwit, Hertog",
-     "mechanism": "Op=op",
-     "price": 4.99,
-     "page": 42,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/42"
-    },
-    {
-     "title": "M.u.v. speciaalbieren",
-     "mechanism": "Van 5,89 voor 4,99",
-     "price": 4.99,
-     "was": 5.89,
-     "page": 42,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/42"
-    },
-    {
-     "title": "Hertog Jan Pils",
+     "title": "Warsteiner",
      "mechanism": "25% korting",
-     "price": 20.65,
+     "page": 36,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/36"
+    },
+    {
+     "title": "Amstel Pils",
+     "mechanism": "Van 17,98 voor 13,49",
+     "price": 13.49,
+     "was": 17.98,
      "size": "Krat 24 flesjes à 30 cl",
-     "page": 42,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/42"
+     "page": 36,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/36"
     },
     {
-     "title": "Wyborowa",
-     "mechanism": "Van 12,99 voor 9,99",
-     "price": 9.99,
-     "was": 12.99,
+     "title": "Warsteiner",
+     "mechanism": "Op=op",
+     "price": 4.87,
+     "was": 6.49,
+     "page": 36,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/36"
+    },
+    {
+     "title": "Chouffe N'Ice",
+     "mechanism": "Op=op",
+     "price": 5.99,
+     "was": 12.67,
+     "size": "Fles 750 ml",
+     "page": 36,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/36"
+    },
+    {
+     "title": "Speelkwartier",
+     "mechanism": "Van 4,99 voor 0,99",
+     "price": 0.99,
+     "was": 4.99,
+     "page": 40,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/40"
+    },
+    {
+     "title": "LOL Mixpakket",
+     "mechanism": "Van 6,99 voor 3,99",
+     "price": 3.99,
+     "was": 6.99,
+     "page": 41,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/41"
+    },
+    {
+     "title": "Perla",
+     "mechanism": "Op=op",
+     "price": 5.99,
      "page": 43,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/43"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/43"
     },
     {
-     "title": "Baileys",
-     "mechanism": "Van 25,99 voor 16,99",
-     "price": 16.99,
-     "was": 25.99,
-     "page": 43,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/43"
+     "title": "Luxe Kaasplateau",
+     "mechanism": "Op=op",
+     "page": 44,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/44"
     },
     {
-     "title": "Donald Duck",
-     "mechanism": "Van 2,99 voor 0,69",
-     "price": 0.69,
-     "was": 2.99,
+     "title": "Sushi",
+     "mechanism": "Op=op",
+     "price": 4.49,
      "page": 45,
-     "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/45"
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/45"
+    },
+    {
+     "title": "Kippeling",
+     "mechanism": "Op=op",
+     "price": 6.99,
+     "page": 46,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/46"
+    },
+    {
+     "title": "Varkenshaas",
+     "mechanism": "Van 8,24 voor 4,99",
+     "price": 4.99,
+     "was": 8.24,
+     "size": "Per 600 gram",
+     "page": 46,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/46"
+    },
+    {
+     "title": "Wild Specialiteiten",
+     "mechanism": "Op=op",
+     "page": 46,
+     "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/46"
     }
    ],
    "folder": {
-    "url": "https://view.folders.nl/vomar/vomar-week-48-2026-weekendfolder/page/1",
+    "url": "https://view.folders.nl/vomar/vomar-week-49-2026/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://view.folders.nl/105809/3571923/pages/86eaf999-48f4-44ac-8dad-f7fd875e7972-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/b70321e1-bede-4a32-9d50-8b528c9ffaaa-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.folders.nl/105809/3571923/pages/34ac2377-5be2-4b9c-bcaf-071386f74cbf-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/b36b35e7-6945-4475-9584-c9865c49f6de-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.folders.nl/105809/3571923/pages/b3ac1d43-4d59-4577-9e5b-55dd4e0deb17-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/2b79f6c7-04bd-4f0f-a2a3-6e3ddc39e762-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.folders.nl/105809/3571923/pages/40ac37fa-aa1d-42c7-a4e5-aa55252c334c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/41cd6158-c1dc-470b-8ca5-8a97855f77c5-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://view.folders.nl/105809/3571923/pages/982bf0ad-aa1c-4708-9ec2-2f61e7a30cd6-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/c4e61c1d-be65-49aa-9e8b-fb6d43a92573-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://view.folders.nl/105809/3571923/pages/8ad1603f-0d17-42d5-999e-7146ecbd3381-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/913ac7ac-5b28-4e1a-b84f-90f4cdc4214d-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://view.folders.nl/105809/3571923/pages/e795c0eb-1c49-40c4-9253-46c5436d3611-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/72535b48-0afa-4303-af74-82992b6550cd-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://view.folders.nl/105809/3571923/pages/fb54084b-2a1e-49de-a9b6-0075ec4252af-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/6e7b7593-be0e-44cc-89d1-b4ab287740c6-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://view.folders.nl/105809/3571923/pages/bdfa17ab-d85f-4ba2-af59-d0c55a92025a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/26360d18-b092-4a61-b6d3-ac3bdfe77338-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://view.folders.nl/105809/3571923/pages/d98486db-574e-4b7e-83d7-35281533b637-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/235baf0a-d264-4d36-9bf9-c196415c8286-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://view.folders.nl/105809/3571923/pages/27a04ba1-7da3-40ab-b989-021bb0c7a9ef-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/b520286d-443f-4b63-ac4c-912a0568b6d7-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://view.folders.nl/105809/3571923/pages/9b8f7733-b849-4c03-9fc9-24c8ba6a300c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/01a94edf-0653-4686-9c88-f2a9fa6dd9a6-at600.jpg"
      },
      {
       "n": 13,
-      "image": "https://view.folders.nl/105809/3571923/pages/fb0d8b8d-d6cf-4021-951c-e808d173df0f-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/36cca89b-2d29-4432-b653-6abe50d31b24-at600.jpg"
      },
      {
       "n": 14,
-      "image": "https://view.folders.nl/105809/3571923/pages/690345f8-1b47-49be-839c-68f5f8172e90-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/93e927f6-a8af-4982-b53b-b053e297feed-at600.jpg"
      },
      {
       "n": 15,
-      "image": "https://view.folders.nl/105809/3571923/pages/70f29ef1-3917-4cf5-b228-a7e3b31f336e-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/1e3109b2-2831-45cc-a432-8affa0b8524e-at600.jpg"
      },
      {
       "n": 16,
-      "image": "https://view.folders.nl/105809/3571923/pages/24432115-f25f-4797-8c2f-7482b177c88a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/851856e3-a2e3-4961-b9dd-ed5cdb4224bd-at600.jpg"
      },
      {
       "n": 17,
-      "image": "https://view.folders.nl/105809/3571923/pages/7fde23d9-1f5c-4e4f-b06e-2d80b2e4ebdb-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/b645e7b1-3113-4b5f-abc1-3dec5381993e-at600.jpg"
      },
      {
       "n": 18,
-      "image": "https://view.folders.nl/105809/3571923/pages/01c47315-9fa5-4286-8492-3d352f347a7d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/f5cd9889-da5d-4b88-b2a6-e18339431f79-at600.jpg"
      },
      {
       "n": 19,
-      "image": "https://view.folders.nl/105809/3571923/pages/f602db39-1a51-43a8-83bd-134362aac99c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/05d89e47-d631-44f8-ad56-d3daa813ce99-at600.jpg"
      },
      {
       "n": 20,
-      "image": "https://view.folders.nl/105809/3571923/pages/7c9b4fc2-b8cc-408f-83c1-d4965291f065-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/a5af0610-68c0-4afd-9b06-e1160536ee06-at600.jpg"
      },
      {
       "n": 21,
-      "image": "https://view.folders.nl/105809/3571923/pages/5a1fcdae-43ba-4cdb-b041-2f7b6b643e8c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/3d9ea161-70a6-4973-8403-60710bf3f8ab-at600.jpg"
      },
      {
       "n": 22,
-      "image": "https://view.folders.nl/105809/3571923/pages/88827abc-90dd-4d98-8fc2-55353bc1959e-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/4b2de2bc-427a-4a49-ae71-61300b454c2c-at600.jpg"
      },
      {
       "n": 23,
-      "image": "https://view.folders.nl/105809/3571923/pages/6ac8322d-de12-4557-b639-f43d03f69e93-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/5ab959ea-feb7-4f21-ad95-0b3de6be9086-at600.jpg"
      },
      {
       "n": 24,
-      "image": "https://view.folders.nl/105809/3571923/pages/c1fbd52e-797c-4bad-9610-2e322b5e73df-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/c01df512-0b9d-4318-aa39-cf8aad2ec3ec-at600.jpg"
      },
      {
       "n": 25,
-      "image": "https://view.folders.nl/105809/3571923/pages/7640d5ad-ee57-41e5-87cc-ad4f6949f420-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/a07d1632-4292-4e43-be8f-46e5e4385f6c-at600.jpg"
      },
      {
       "n": 26,
-      "image": "https://view.folders.nl/105809/3571923/pages/5828156a-3fe8-4550-a31a-b5a5fab7cdeb-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/fcac7370-aa93-4fee-a6ee-812f4661d1f9-at600.jpg"
      },
      {
       "n": 27,
-      "image": "https://view.folders.nl/105809/3571923/pages/02d0fadd-5761-473d-a720-3a9de6011690-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/dffb826b-4426-42dc-bd73-aa4d305a706a-at600.jpg"
      },
      {
       "n": 28,
-      "image": "https://view.folders.nl/105809/3571923/pages/a8b78657-6fe6-4402-b93a-c64a56b18ca8-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/b27b050e-cc51-4e6f-b431-6ab771c85629-at600.jpg"
      },
      {
       "n": 29,
-      "image": "https://view.folders.nl/105809/3571923/pages/e611d7a4-2d9a-48ee-9571-bc82b5b265b0-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/64c60d74-5e1c-4f8c-9cae-d83607c06e19-at600.jpg"
      },
      {
       "n": 30,
-      "image": "https://view.folders.nl/105809/3571923/pages/337ba17d-9c8b-41d2-9bff-051b0c864946-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/846cb59f-17c1-42fa-837f-5cafc1793173-at600.jpg"
      },
      {
       "n": 31,
-      "image": "https://view.folders.nl/105809/3571923/pages/0ce323c1-b43b-4d94-b70d-b142c6c55266-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/fd19f193-bd08-4a6c-9393-cd4353237460-at600.jpg"
      },
      {
       "n": 32,
-      "image": "https://view.folders.nl/105809/3571923/pages/cc63a9d7-b9b1-449c-9403-0cdb02800d37-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/46c38cc7-7d78-4d88-84df-8677c99d9699-at600.jpg"
      },
      {
       "n": 33,
-      "image": "https://view.folders.nl/105809/3571923/pages/a460698e-cdb9-4ebb-8441-9650d3bd685f-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/d6f88eba-5e21-4a84-bcc8-9f83aba79de4-at600.jpg"
      },
      {
       "n": 34,
-      "image": "https://view.folders.nl/105809/3571923/pages/48993c2d-c785-4087-8689-64ab695b4651-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/6e0fae48-d608-4833-b1ac-a0f4e95a0e41-at600.jpg"
      },
      {
       "n": 35,
-      "image": "https://view.folders.nl/105809/3571923/pages/b36ca93d-f6fa-44bd-a8ed-f6b3a7601cfd-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/d829337b-5761-4798-933e-0e5bc034022c-at600.jpg"
      },
      {
       "n": 36,
-      "image": "https://view.folders.nl/105809/3571923/pages/6f2f2c02-5f89-4073-8e0d-e589e19e1eff-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/f70e1e8b-6036-4756-97c2-0da2a736da45-at600.jpg"
      },
      {
       "n": 37,
-      "image": "https://view.folders.nl/105809/3571923/pages/c00e1c46-8ed8-4238-a767-1a07dd54f24a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/bc5c2167-3135-4e35-9976-a9f5c76506b9-at600.jpg"
      },
      {
       "n": 38,
-      "image": "https://view.folders.nl/105809/3571923/pages/3361ac0e-7640-44a7-a979-4cd0150be21d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/4f192fc2-0d34-471e-88fa-d7c6a5319246-at600.jpg"
      },
      {
       "n": 39,
-      "image": "https://view.folders.nl/105809/3571923/pages/eb8a662e-03ea-46c5-8f3b-2e1e0ffd0d09-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/807b53b0-8a4e-494c-b99f-fd825b5488b2-at600.jpg"
      },
      {
       "n": 40,
-      "image": "https://view.folders.nl/105809/3571923/pages/e4453711-a554-4409-a59d-9bb2561e2fd4-at600.jpg"
+      "image": "https://view.folders.nl/105809/3578191/pages/63a8289a-c426-4b40-becd-61788157bfd0-at600.jpg"
      }
     ]
    }
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
      "title": "Oral-B tandpasta",
@@ -1325,8 +1266,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
      "title": "Chocomel of Fristi",
@@ -1529,8 +1470,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
    "offers": [
     {
      "title": "SanLucar mandarijnen",
@@ -1821,41 +1762,386 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
-   "fetchedAt": "2026-11-26T15:05:37.646Z",
-   "offers": [],
+   "checkedAt": "2026-11-27T14:58:16.811Z",
+   "fetchedAt": "2026-11-27T14:58:16.811Z",
+   "offers": [
+    {
+     "title": "St. Hendrick",
+     "mechanism": "10% korting",
+     "page": 6,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/6"
+    },
+    {
+     "title": "Marqt",
+     "mechanism": "10% korting",
+     "page": 8,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/8"
+    },
+    {
+     "title": "Zonnemaire",
+     "mechanism": "Nu 3.41",
+     "page": 9,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/9"
+    },
+    {
+     "title": "Nieuw in onts",
+     "mechanism": "10% korting",
+     "price": 3.89,
+     "page": 9,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/9"
+    },
+    {
+     "title": "Geschikt",
+     "mechanism": "10% korting",
+     "page": 10,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/10"
+    },
+    {
+     "title": "Luna e Terra",
+     "mechanism": "10% korting",
+     "page": 13,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/13"
+    },
+    {
+     "title": "IL GRiLLO BRUT",
+     "mechanism": "10% korting",
+     "page": 13,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/13"
+    },
+    {
+     "title": "Kerstkrans",
+     "mechanism": "Nu 2.49",
+     "page": 14,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/14"
+    },
+    {
+     "title": "Écht eten zonder omwegen",
+     "mechanism": "Nu 5.84",
+     "page": 14,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/14"
+    },
+    {
+     "title": "CONFERENCE PEREN",
+     "mechanism": "10% korting",
+     "page": 14,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/14"
+    },
+    {
+     "title": "Amaizin",
+     "mechanism": "Nu 3.49",
+     "page": 17,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/17"
+    },
+    {
+     "title": "Weerribben Zuivel",
+     "mechanism": "10% korting",
+     "price": 11.99,
+     "page": 21,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/21"
+    },
+    {
+     "title": "TEMPRANiLLO",
+     "mechanism": "Van 5,79 voor 3,75",
+     "price": 3.75,
+     "was": 5.79,
+     "page": 21,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/21"
+    },
+    {
+     "title": "Actieprijs per kg: 44.90",
+     "mechanism": "Nu 4.49",
+     "page": 21,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/21"
+    },
+    {
+     "title": "Kipfiletrollade",
+     "mechanism": "Nu 3.86",
+     "page": 22,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/22"
+    },
+    {
+     "title": "Glutenvrij, ie",
+     "mechanism": "10% korting",
+     "page": 27,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/27"
+    },
+    {
+     "title": "Rose & Vanilla",
+     "mechanism": "Nu 1.79",
+     "page": 28,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/28"
+    },
+    {
+     "title": "Nieuw in ons",
+     "mechanism": "10% korting",
+     "price": 4.49,
+     "page": 28,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/28"
+    },
+    {
+     "title": "Grootverpakking",
+     "mechanism": "10% korting",
+     "page": 28,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/28"
+    },
+    {
+     "title": "Heerlijke, milde pure reep",
+     "mechanism": "Van 7,79 voor 3,99",
+     "price": 3.99,
+     "was": 7.79,
+     "page": 29,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/29"
+    },
+    {
+     "title": "Yogi Tea",
+     "mechanism": "Nu 2.69",
+     "page": 30,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/30"
+    },
+    {
+     "title": "CHRISTMAS TEA",
+     "mechanism": "10% korting",
+     "page": 30,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/30"
+    },
+    {
+     "title": "KORTiNG",
+     "mechanism": "Nu 3.77",
+     "page": 35,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/35"
+    },
+    {
+     "title": "Muhammara",
+     "mechanism": "2 voor 600",
+     "page": 36,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/36"
+    },
+    {
+     "title": "Ei-truffel salade",
+     "mechanism": "2 voor 600",
+     "page": 36,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/36"
+    },
+    {
+     "title": "Basilicum",
+     "mechanism": "2 voor 600",
+     "page": 37,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/37"
+    },
+    {
+     "title": "Tapenade tricolore",
+     "mechanism": "2 voor 600",
+     "page": 37,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/37"
+    },
+    {
+     "title": "Zalm-dille salade",
+     "mechanism": "2 voor 600",
+     "page": 37,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/37"
+    },
+    {
+     "title": "Landpartie",
+     "mechanism": "10% korting",
+     "page": 38,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/38"
+    },
+    {
+     "title": "Sparkteez",
+     "mechanism": "10% korting",
+     "page": 38,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/38"
+    },
+    {
+     "title": "Esspo",
+     "mechanism": "Nu 9.45",
+     "page": 39,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/39"
+    },
+    {
+     "title": "Leuk om n",
+     "mechanism": "10% korting",
+     "price": 3.59,
+     "page": 39,
+     "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/39"
+    }
+   ],
    "folder": {
-    "url": "https://view.publitas.com/ekoplaza/udea-weekfolder-49-agf-84512/page/1",
+    "url": "https://view.publitas.com/ekoplaza/ekoplaza-inspiratieboekje-kerst-2026/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://view.publitas.com/1270/3576779/pages/23704ccf-bdf0-45f1-9477-224094c07a3d-at600.jpg"
+      "image": "https://view.publitas.com/1270/3557781/pages/16825360-580f-4a55-a01f-60406b9e2689-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.publitas.com/1270/3576779/pages/cc1c7119-3420-4af8-b085-b0e4842da7f1-at600.jpg"
+      "image": "https://view.publitas.com/1270/3557781/pages/7a299e80-bf30-4a31-9715-b50cfc3ed521-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.publitas.com/1270/3576779/pages/21b950f1-b33a-44c9-9a4b-df745c4864e5-at600.jpg"
+      "image": "https://view.publitas.com/1270/3557781/pages/1bb21946-6618-4c74-8a0d-62c49effe409-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.publitas.com/1270/3576779/pages/8ee9ca21-528b-4c04-a0b1-0482874fab2d-at600.jpg"
+      "image": "https://view.publitas.com/1270/3557781/pages/66b93c66-614f-42ac-96ba-df38e4b40348-at600.jpg"
+     },
+     {
+      "n": 5,
+      "image": "https://view.publitas.com/1270/3557781/pages/bdf7443c-14f8-4e50-8495-a8054ab8f199-at600.jpg"
+     },
+     {
+      "n": 6,
+      "image": "https://view.publitas.com/1270/3557781/pages/895213bc-dcaa-4c31-b756-de40c73fbfc9-at600.jpg"
+     },
+     {
+      "n": 7,
+      "image": "https://view.publitas.com/1270/3557781/pages/7a858e93-024d-4f9c-be15-ca26e171f5b9-at600.jpg"
+     },
+     {
+      "n": 8,
+      "image": "https://view.publitas.com/1270/3557781/pages/53e97729-6eec-4f1a-bcaf-39feea1e518c-at600.jpg"
+     },
+     {
+      "n": 9,
+      "image": "https://view.publitas.com/1270/3557781/pages/486c3ff8-6bf6-4984-b7d6-63944a27bd5b-at600.jpg"
+     },
+     {
+      "n": 10,
+      "image": "https://view.publitas.com/1270/3557781/pages/cf4c8052-18ed-42a9-8a7b-43764a5f9f84-at600.jpg"
+     },
+     {
+      "n": 11,
+      "image": "https://view.publitas.com/1270/3557781/pages/5318e234-e47f-48dc-befd-d2fe5efb2f92-at600.jpg"
+     },
+     {
+      "n": 12,
+      "image": "https://view.publitas.com/1270/3557781/pages/e1859f5e-4054-4136-af5b-83c51455bb4d-at600.jpg"
+     },
+     {
+      "n": 13,
+      "image": "https://view.publitas.com/1270/3557781/pages/55ae7f95-cae1-4f35-874a-412a0aed6fbc-at600.jpg"
+     },
+     {
+      "n": 14,
+      "image": "https://view.publitas.com/1270/3557781/pages/bb56a2cf-d2a2-4638-862f-0f08f095f816-at600.jpg"
+     },
+     {
+      "n": 15,
+      "image": "https://view.publitas.com/1270/3557781/pages/aa8a507f-826c-4030-86ad-7dd1651327ee-at600.jpg"
+     },
+     {
+      "n": 16,
+      "image": "https://view.publitas.com/1270/3557781/pages/ca5880f5-9868-4165-afec-4ebd31429e2a-at600.jpg"
+     },
+     {
+      "n": 17,
+      "image": "https://view.publitas.com/1270/3557781/pages/ccf96e92-a9b3-4e49-8eec-b291607831b8-at600.jpg"
+     },
+     {
+      "n": 18,
+      "image": "https://view.publitas.com/1270/3557781/pages/76f9ff43-173e-4d82-aac6-30b4d1786b41-at600.jpg"
+     },
+     {
+      "n": 19,
+      "image": "https://view.publitas.com/1270/3557781/pages/5e327e5a-6d20-4a41-abac-27175efa9c0b-at600.jpg"
+     },
+     {
+      "n": 20,
+      "image": "https://view.publitas.com/1270/3557781/pages/495e0130-8aa9-483a-a728-0eb282f33d23-at600.jpg"
+     },
+     {
+      "n": 21,
+      "image": "https://view.publitas.com/1270/3557781/pages/b1df63ac-4c2b-4483-a0dd-507577352abc-at600.jpg"
+     },
+     {
+      "n": 22,
+      "image": "https://view.publitas.com/1270/3557781/pages/84717fae-977c-4fe1-82b1-c77a33dad861-at600.jpg"
+     },
+     {
+      "n": 23,
+      "image": "https://view.publitas.com/1270/3557781/pages/6cc892eb-4a3c-4f67-bbcd-75a46ba51512-at600.jpg"
+     },
+     {
+      "n": 24,
+      "image": "https://view.publitas.com/1270/3557781/pages/9eb6d068-bf81-43e4-8c22-d75034821bd9-at600.jpg"
+     },
+     {
+      "n": 25,
+      "image": "https://view.publitas.com/1270/3557781/pages/42733b1b-14fc-469a-9ed2-b2ffef5ac13c-at600.jpg"
+     },
+     {
+      "n": 26,
+      "image": "https://view.publitas.com/1270/3557781/pages/f4e3004d-acfb-493d-9d18-14c63a823e2c-at600.jpg"
+     },
+     {
+      "n": 27,
+      "image": "https://view.publitas.com/1270/3557781/pages/d0ef2ae5-061f-4677-a271-c1d7cebd3dad-at600.jpg"
+     },
+     {
+      "n": 28,
+      "image": "https://view.publitas.com/1270/3557781/pages/7aedd951-0b10-4e07-9a12-a77814c3b88b-at600.jpg"
+     },
+     {
+      "n": 29,
+      "image": "https://view.publitas.com/1270/3557781/pages/d5f1e66c-31e7-4e83-aea7-c67bb693b995-at600.jpg"
+     },
+     {
+      "n": 30,
+      "image": "https://view.publitas.com/1270/3557781/pages/77a46b5f-ae5d-475a-a575-3503e32bb2a8-at600.jpg"
+     },
+     {
+      "n": 31,
+      "image": "https://view.publitas.com/1270/3557781/pages/c0a6192d-bfce-4d8e-9d94-30a1dd68e5e8-at600.jpg"
+     },
+     {
+      "n": 32,
+      "image": "https://view.publitas.com/1270/3557781/pages/7ddb2582-8eb3-4861-83b1-53a3344acd9f-at600.jpg"
+     },
+     {
+      "n": 33,
+      "image": "https://view.publitas.com/1270/3557781/pages/3751dd8f-15ea-45c2-adb2-b586bce20f94-at600.jpg"
+     },
+     {
+      "n": 34,
+      "image": "https://view.publitas.com/1270/3557781/pages/5fba2853-f36f-4ef8-b54b-11a841ece760-at600.jpg"
+     },
+     {
+      "n": 35,
+      "image": "https://view.publitas.com/1270/3557781/pages/42e42be5-4117-490a-b87b-33a729e3dbc3-at600.jpg"
+     },
+     {
+      "n": 36,
+      "image": "https://view.publitas.com/1270/3557781/pages/6051052c-a3bb-4529-b127-8a7d4a06d646-at600.jpg"
+     },
+     {
+      "n": 37,
+      "image": "https://view.publitas.com/1270/3557781/pages/d628c2d7-e5d6-482a-95b4-8f3c9df53b92-at600.jpg"
+     },
+     {
+      "n": 38,
+      "image": "https://view.publitas.com/1270/3557781/pages/98f5a525-b9c6-485d-a6be-897bb4595c79-at600.jpg"
+     },
+     {
+      "n": 39,
+      "image": "https://view.publitas.com/1270/3557781/pages/36cff9e0-783e-4a81-a122-fe6c499d8729-at600.jpg"
+     },
+     {
+      "n": 40,
+      "image": "https://view.publitas.com/1270/3557781/pages/70abf8d5-1d95-4e77-9a1c-bde12ac0881c-at600.jpg"
      }
     ]
    }
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-11-26T15:05:37.646Z",
+   "checkedAt": "2026-11-27T14:58:16.811Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
