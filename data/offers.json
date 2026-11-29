@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-28T14:07:51.883Z",
+ "updatedAt": "2026-11-29T14:10:17.570Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Ook verkrijgbaar",
@@ -57,8 +57,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Johma salades",
@@ -518,8 +518,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Coca-Cola, Fanta,",
@@ -1026,8 +1026,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Maggi roerbaknoedels, maaltijdmix of Heat & Eat",
@@ -1155,8 +1155,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Chocomel of Fristi",
@@ -1359,8 +1359,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "Tomatensoep,",
@@ -1641,8 +1641,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
-   "fetchedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
+   "fetchedAt": "2026-11-29T14:10:17.570Z",
    "offers": [
     {
      "title": "St. Hendrick",
@@ -2013,14 +2013,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-11-28T14:07:51.883Z",
+   "checkedAt": "2026-11-29T14:10:17.570Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
