@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-08T16:36:27.333Z",
+ "updatedAt": "2026-12-09T18:52:36.954Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "AH Mango",
@@ -295,8 +295,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "Kruimige aardappelen",
@@ -765,8 +765,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "Remia Saus",
@@ -1271,8 +1271,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "Kipfilet is lekker veelzijdig",
@@ -1588,8 +1588,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "SPAR roomboter appelflap,",
@@ -1785,8 +1785,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "Daar word je toch blij van!",
@@ -2024,8 +2024,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
-   "fetchedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
+   "fetchedAt": "2026-12-09T18:52:36.954Z",
    "offers": [
     {
      "title": "Actieprijs per kg: 24.50",
@@ -2302,14 +2302,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-08T16:36:27.333Z",
+   "checkedAt": "2026-12-09T18:52:36.954Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
