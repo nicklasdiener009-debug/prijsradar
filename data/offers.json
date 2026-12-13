@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-12T20:40:53.877Z",
+ "updatedAt": "2026-12-13T19:52:00.169Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "AH Excellent",
@@ -280,8 +280,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "Zoete aardappelen",
@@ -596,8 +596,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "Noordwoudse",
@@ -1229,8 +1229,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "Ehrmann Grand dessert",
@@ -1351,8 +1351,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "SPAR roomboter appelflap,",
@@ -1548,8 +1548,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [
     {
      "title": "BESTEKZEGEL",
@@ -1809,8 +1809,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
-   "fetchedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
+   "fetchedAt": "2026-12-13T19:52:00.169Z",
    "offers": [],
    "folder": {
     "url": "https://view.publitas.com/ekoplaza/biotope-personeelsmagazine-winter-2026-fr/page/1",
@@ -1980,14 +1980,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-12T20:40:53.877Z",
+   "checkedAt": "2026-12-13T19:52:00.169Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
