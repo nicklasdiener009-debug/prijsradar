@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T10:43:54.801Z",
+ "updatedAt": "2026-12-20T10:45:25.510Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "Zadig & Voltaire",
@@ -63,8 +63,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "Johma",
@@ -511,8 +511,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "Pak of fles 1 liter.",
@@ -1250,8 +1250,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "West-Friese achterham",
@@ -1578,8 +1578,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "SPAR verse sappen of",
@@ -1794,8 +1794,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "Filet of",
@@ -2120,8 +2120,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
-   "fetchedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
+   "fetchedAt": "2026-12-20T10:45:25.510Z",
    "offers": [
     {
      "title": "Actieprijs per kg: 28.90",
@@ -2516,14 +2516,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-19T10:43:54.801Z",
+   "checkedAt": "2026-12-20T10:45:25.510Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
