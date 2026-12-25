@@ -1,70 +1,370 @@
 {
- "updatedAt": "2026-12-24T12:21:34.896Z",
+ "updatedAt": "2026-12-25T12:07:51.453Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
-     "title": "Zadig & Voltaire",
-     "mechanism": "Van 81,99 voor 35,99",
-     "price": 35.99,
-     "was": 81.99,
-     "page": 5,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-52-2026/page/5"
+     "title": "Droog",
+     "mechanism": "10% korting",
+     "price": 13.99,
+     "size": "10 stuks",
+     "page": 1,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/1"
     },
     {
-     "title": "Parfum",
-     "mechanism": "Van 95,99 voor 39,99",
-     "price": 39.99,
-     "was": 95.99,
-     "page": 5,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-52-2026/page/5"
+     "title": "AH Excellent mix",
+     "mechanism": "Op=op",
+     "page": 6,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/6"
     },
     {
-     "title": "De adviesprijs is de door de leverancier aanbevolen verkoopprijs.",
-     "mechanism": "Van 109,99 voor 49,99",
-     "price": 49.99,
-     "was": 109.99,
-     "page": 5,
-     "url": "https://folder.ah.nl/voordeelshop-folder-week-52-2026/page/5"
+     "title": "AH Excellent",
+     "mechanism": "25% korting",
+     "page": 6,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/6"
+    },
+    {
+     "title": "AH Gerookte",
+     "mechanism": "50% korting",
+     "size": "zalmsnippers 200 gram",
+     "page": 9,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/9"
+    },
+    {
+     "title": "Activeren",
+     "mechanism": "1+1 gratis",
+     "page": 10,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/10"
+    },
+    {
+     "title": "Droog",
+     "mechanism": "25% korting",
+     "page": 11,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/11"
+    },
+    {
+     "title": "Civa",
+     "mechanism": "Op=op",
+     "page": 12,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
+    },
+    {
+     "title": "AH Excellent",
+     "mechanism": "Op=op",
+     "page": 12,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
+    },
+    {
+     "title": "Droog",
+     "mechanism": "Van 6,99 voor 6,29",
+     "price": 6.29,
+     "was": 6.99,
+     "page": 12,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
+    },
+    {
+     "title": "Birra Moretti of Desperados",
+     "mechanism": "25% korting",
+     "page": 13,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/13"
+    },
+    {
+     "title": "Royal Club tonic",
+     "mechanism": "60% korting",
+     "page": 15,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/15"
+    },
+    {
+     "title": "AH Hyacint of",
+     "mechanism": "Op=op",
+     "price": 7.99,
+     "size": "blauwe druifjes in pot",
+     "page": 18,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/18"
+    },
+    {
+     "title": "AH Goudreinette appels",
+     "mechanism": "35% korting",
+     "page": 20,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/20"
+    },
+    {
+     "title": "Knolselderij",
+     "mechanism": "25% korting",
+     "page": 20,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/20"
+    },
+    {
+     "title": "De actieprijs is 0.89",
+     "mechanism": "40% korting",
+     "page": 22,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/22"
+    },
+    {
+     "title": "De actieprijs is 2.99",
+     "mechanism": "Gratis",
+     "page": 25,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/25"
+    },
+    {
+     "title": "Verse pasta's",
+     "mechanism": "1+1 gratis",
+     "page": 30,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/30"
+    },
+    {
+     "title": "Celebrations",
+     "mechanism": "25% korting",
+     "page": 32,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/32"
+    },
+    {
+     "title": "Sport repen",
+     "mechanism": "25% korting",
+     "page": 32,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/32"
+    },
+    {
+     "title": "Senseo en L'OR*",
+     "mechanism": "Halve prijs",
+     "page": 33,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/33"
+    },
+    {
+     "title": "Quickwash en",
+     "mechanism": "1+1 gratis",
+     "page": 35,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/35"
+    },
+    {
+     "title": "PEFC-gerecycled",
+     "mechanism": "Gratis",
+     "page": 36,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/36"
+    },
+    {
+     "title": "De actieprijs",
+     "mechanism": "50% korting",
+     "page": 39,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
+    },
+    {
+     "title": "De actieprijs is 1.99",
+     "mechanism": "50% korting",
+     "page": 39,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
+    },
+    {
+     "title": "Tony's",
+     "mechanism": "50% korting",
+     "page": 39,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
+    },
+    {
+     "title": "De actieprijs is 2.49",
+     "mechanism": "50% korting",
+     "page": 40,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
+    },
+    {
+     "title": "De actieprijs is 1.34",
+     "mechanism": "50% korting",
+     "page": 40,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
+    },
+    {
+     "title": "Iglo Chicken Shop",
+     "mechanism": "50% korting",
+     "page": 40,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
+    },
+    {
+     "title": "Limoncello Spritz",
+     "mechanism": "50% korting",
+     "size": "750 ml",
+     "page": 40,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
+    },
+    {
+     "title": "Plug-in thuisbatterij",
+     "mechanism": "Gratis",
+     "page": 41,
+     "url": "https://folder.ah.nl/bonus-week-53-2026/page/41"
     }
    ],
    "folder": {
-    "url": "https://folder.ah.nl/voordeelshop-folder-week-52-2026/page/1",
+    "url": "https://folder.ah.nl/bonus-week-53-2026/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://folder.ah.nl/15958/3616744/pages/0b7ab363-c61d-4954-9c8b-110e67316c0b-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/e849f906-8bf7-43c6-a2b1-122186e2ba6e-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://folder.ah.nl/15958/3616744/pages/ce829a75-4128-47d4-8a6f-d4e5e2b8fb8a-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/b35fa948-1d48-402e-9470-720e7f91b76e-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://folder.ah.nl/15958/3616744/pages/9087c586-cc72-4e6b-b2e1-2cd56605ca10-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/e7f6ee7e-bb26-48cf-bece-be61a311c407-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://folder.ah.nl/15958/3616744/pages/368fbf1c-97d6-464f-94df-06ac1fdd86d5-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/aaa783cb-d5a8-4f82-a22b-08db6b14022b-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://folder.ah.nl/15958/3616744/pages/aa6178a8-0cb9-487e-82cf-4bbdd8e1a1c4-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/3b28f3c4-9e80-4aae-afa6-cb64b29b61d1-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://folder.ah.nl/15958/3616744/pages/c886410a-bc95-48b1-b2b1-4ddff72af91f-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3643085/pages/174df2fd-042f-4720-abae-239e3bbb5977-at600.jpg"
+     },
+     {
+      "n": 7,
+      "image": "https://folder.ah.nl/15958/3643085/pages/85065244-8bfe-4f7b-b1d1-8b74d4ab8d14-at600.jpg"
+     },
+     {
+      "n": 8,
+      "image": "https://folder.ah.nl/15958/3643085/pages/620b9893-9b94-440b-8ab6-848ea399245d-at600.jpg"
+     },
+     {
+      "n": 9,
+      "image": "https://folder.ah.nl/15958/3643085/pages/a1347750-71fd-4c7b-adbb-2d4cb906464f-at600.jpg"
+     },
+     {
+      "n": 10,
+      "image": "https://folder.ah.nl/15958/3643085/pages/a0677ab7-efc7-4313-b822-952d7dd42221-at600.jpg"
+     },
+     {
+      "n": 11,
+      "image": "https://folder.ah.nl/15958/3643085/pages/e1c67deb-5fd8-4b0b-b8ef-7db5dfc7e309-at600.jpg"
+     },
+     {
+      "n": 12,
+      "image": "https://folder.ah.nl/15958/3643085/pages/6446479a-561d-47a9-a77b-e26716ccc778-at600.jpg"
+     },
+     {
+      "n": 13,
+      "image": "https://folder.ah.nl/15958/3643085/pages/bc5b80a0-ed3c-4b99-bf68-2d0df9d173b7-at600.jpg"
+     },
+     {
+      "n": 14,
+      "image": "https://folder.ah.nl/15958/3643085/pages/f10929cf-68a0-4cec-beaf-086497df9119-at600.jpg"
+     },
+     {
+      "n": 15,
+      "image": "https://folder.ah.nl/15958/3643085/pages/77d34f4a-192d-4204-ace2-595c4c010416-at600.jpg"
+     },
+     {
+      "n": 16,
+      "image": "https://folder.ah.nl/15958/3643085/pages/dc28e5ae-3984-40e7-8f72-7854a4cb5b4b-at600.jpg"
+     },
+     {
+      "n": 17,
+      "image": "https://folder.ah.nl/15958/3643085/pages/926b3c4e-d86f-4c5c-9acd-d3feb976ab25-at600.jpg"
+     },
+     {
+      "n": 18,
+      "image": "https://folder.ah.nl/15958/3643085/pages/d5325d67-af2c-4ea9-b1bb-7a95587466c2-at600.jpg"
+     },
+     {
+      "n": 19,
+      "image": "https://folder.ah.nl/15958/3643085/pages/a1b63728-f077-479e-afef-c9984da00810-at600.jpg"
+     },
+     {
+      "n": 20,
+      "image": "https://folder.ah.nl/15958/3643085/pages/865fc207-ba50-4977-8473-56c591ff6d26-at600.jpg"
+     },
+     {
+      "n": 21,
+      "image": "https://folder.ah.nl/15958/3643085/pages/bc2e748b-c323-482a-bdbd-6a47362e8dc3-at600.jpg"
+     },
+     {
+      "n": 22,
+      "image": "https://folder.ah.nl/15958/3643085/pages/6b577c3f-c398-44df-9855-f7f6006ced8a-at600.jpg"
+     },
+     {
+      "n": 23,
+      "image": "https://folder.ah.nl/15958/3643085/pages/44bc59c9-da40-4c40-9512-7e00c82096d7-at600.jpg"
+     },
+     {
+      "n": 24,
+      "image": "https://folder.ah.nl/15958/3643085/pages/f221951f-47ef-49f5-bffb-486de34746b7-at600.jpg"
+     },
+     {
+      "n": 25,
+      "image": "https://folder.ah.nl/15958/3643085/pages/18b5effb-b204-4f79-9c32-03b27a9c20e1-at600.jpg"
+     },
+     {
+      "n": 26,
+      "image": "https://folder.ah.nl/15958/3643085/pages/17f5d8f8-c38c-4607-a524-e6a68691500e-at600.jpg"
+     },
+     {
+      "n": 27,
+      "image": "https://folder.ah.nl/15958/3643085/pages/3ecca661-582f-4082-8064-5ac022452c9b-at600.jpg"
+     },
+     {
+      "n": 28,
+      "image": "https://folder.ah.nl/15958/3643085/pages/dbb09086-0535-4c52-a78f-5f24fa7c1c94-at600.jpg"
+     },
+     {
+      "n": 29,
+      "image": "https://folder.ah.nl/15958/3643085/pages/2aa34bc6-9d99-45e9-b2fd-3cea43e56f0e-at600.jpg"
+     },
+     {
+      "n": 30,
+      "image": "https://folder.ah.nl/15958/3643085/pages/1132e8c7-38d7-4ec2-afe7-65e355638e58-at600.jpg"
+     },
+     {
+      "n": 31,
+      "image": "https://folder.ah.nl/15958/3643085/pages/c593e39f-4eee-4115-9c49-445443bdec89-at600.jpg"
+     },
+     {
+      "n": 32,
+      "image": "https://folder.ah.nl/15958/3643085/pages/ad93d87c-bb03-4a10-9f14-bd5ab67cd72f-at600.jpg"
+     },
+     {
+      "n": 33,
+      "image": "https://folder.ah.nl/15958/3643085/pages/28ebe657-1acd-4fe6-ac4c-c3d240f8b373-at600.jpg"
+     },
+     {
+      "n": 34,
+      "image": "https://folder.ah.nl/15958/3643085/pages/7d4feea2-51dd-4976-ad81-9b47014d2061-at600.jpg"
+     },
+     {
+      "n": 35,
+      "image": "https://folder.ah.nl/15958/3643085/pages/9072ca78-f004-46fe-837a-67d18ec07b3a-at600.jpg"
+     },
+     {
+      "n": 36,
+      "image": "https://folder.ah.nl/15958/3643085/pages/7f2cdabf-2fcd-43aa-bda7-9e6f4ce085a3-at600.jpg"
+     },
+     {
+      "n": 37,
+      "image": "https://folder.ah.nl/15958/3643085/pages/5b091fdc-ed26-4ccb-9e4f-f96c8146db04-at600.jpg"
+     },
+     {
+      "n": 38,
+      "image": "https://folder.ah.nl/15958/3643085/pages/2cbebc9b-0b5e-435a-a473-8850141f0927-at600.jpg"
+     },
+     {
+      "n": 39,
+      "image": "https://folder.ah.nl/15958/3643085/pages/e34b9a86-32dc-4ba2-b6cb-7a0070afb8af-at600.jpg"
+     },
+     {
+      "n": 40,
+      "image": "https://folder.ah.nl/15958/3643085/pages/b0b341d8-6588-47ba-9a39-cdd0ca68d0ff-at600.jpg"
      }
     ]
    }
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "Tapas, spreads of dips",
@@ -378,8 +678,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "Pak of fles 1 liter.",
@@ -954,171 +1254,171 @@
     "pages": [
      {
       "n": 1,
-      "image": "https://view.folders.nl/105809/3626939/pages/e357d618-a478-4d45-8c3f-308d5439211e-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/69df2572-c848-42bf-af63-fae790122d85-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.folders.nl/105809/3626939/pages/1fe35725-561f-44f2-9883-e5e20a09f0e3-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/41ab216a-d47b-4b36-9288-1e2e63a51c0a-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.folders.nl/105809/3626939/pages/66fe45ac-ed94-4f56-9e97-5692e6f4fcac-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/e674cf3e-1c05-49ac-94a2-129515490fbb-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.folders.nl/105809/3626939/pages/c4090260-b053-41ef-b5b7-5090f471c77e-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/1c21f476-807e-40aa-a32e-879cb2eb5899-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://view.folders.nl/105809/3626939/pages/7b2a5f42-43ea-47ea-99e9-22061f4618c4-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/919d6157-ee7c-4386-bde6-68c07612caa4-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://view.folders.nl/105809/3626939/pages/ae6edfa0-8607-4e99-93b3-12fbd9ef1235-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/63e9e269-458a-4e8f-9255-7120a58f8bc7-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://view.folders.nl/105809/3626939/pages/aac0fb74-b260-4a19-b0ab-b5df1bdb5909-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/4be0b7f7-9534-40cc-aef1-016ef87204c8-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://view.folders.nl/105809/3626939/pages/ba93d44e-beb8-47c1-8dc5-9b5f2b400e6a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/c8a9571e-cc78-4668-8861-bec630186112-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://view.folders.nl/105809/3626939/pages/9921b34f-80f7-4055-bed5-4090ab9a3330-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/ce3be618-7891-4673-ad48-0fcb7801f9c4-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://view.folders.nl/105809/3626939/pages/bcff6fc0-be6f-4ede-bbad-12ff3ed129ac-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/b50be24c-a766-4d46-8f00-60dd82b5c41e-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://view.folders.nl/105809/3626939/pages/614c2731-f6ea-4874-9efe-c270f4186b1f-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/cef0843d-1bce-4e7f-b445-bd2d1ee8742a-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://view.folders.nl/105809/3626939/pages/d4d1f88e-8b22-4d09-a7fc-14707d774d37-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/603b1b95-145a-4160-8995-1937971be208-at600.jpg"
      },
      {
       "n": 13,
-      "image": "https://view.folders.nl/105809/3626939/pages/0aebb463-d166-41c8-b54a-a7af5d256cae-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/292e499e-4d9f-4cda-9a02-d6adf4a35965-at600.jpg"
      },
      {
       "n": 14,
-      "image": "https://view.folders.nl/105809/3626939/pages/1af4cef1-7635-4450-a099-1ea4dcb597ca-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/c21e5254-67e2-47fd-8447-415156e87331-at600.jpg"
      },
      {
       "n": 15,
-      "image": "https://view.folders.nl/105809/3626939/pages/02edfc01-45e2-41b6-bb87-1eb43182c26d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/a4bba88b-cfd8-41a5-b35f-ef9a377ebdd1-at600.jpg"
      },
      {
       "n": 16,
-      "image": "https://view.folders.nl/105809/3626939/pages/9eb379ee-b8da-48fd-b007-f80810ae458a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/1f04bf95-f495-42a8-97cc-b086e233a287-at600.jpg"
      },
      {
       "n": 17,
-      "image": "https://view.folders.nl/105809/3626939/pages/52221897-7419-4c50-a61b-08ccd433705d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/9881ecda-70c4-4a30-bfcc-99bb5d7b6195-at600.jpg"
      },
      {
       "n": 18,
-      "image": "https://view.folders.nl/105809/3626939/pages/a40381d3-a91d-457c-b23f-9cd45927a821-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/4696e365-34ed-4961-8fc2-49cd75e12e0d-at600.jpg"
      },
      {
       "n": 19,
-      "image": "https://view.folders.nl/105809/3626939/pages/41f6ced6-6351-4598-9a2a-98025a690a2a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/1fc3626c-abe5-4bfc-a4aa-901ee771c9c5-at600.jpg"
      },
      {
       "n": 20,
-      "image": "https://view.folders.nl/105809/3626939/pages/4e31b7ce-e311-425d-b87a-4befafaec582-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/0799f9ea-1a0d-46ca-8698-ea869ead17e2-at600.jpg"
      },
      {
       "n": 21,
-      "image": "https://view.folders.nl/105809/3626939/pages/cb38c2b1-d091-4094-8ee7-fcf68c590e5d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/91fcb8b6-53ed-405f-a47d-6828641f18fe-at600.jpg"
      },
      {
       "n": 22,
-      "image": "https://view.folders.nl/105809/3626939/pages/b54d9015-c832-4a6f-a4b5-ba1504b46d7b-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/c5159c4f-b0a4-4711-b1df-29d01d91c1da-at600.jpg"
      },
      {
       "n": 23,
-      "image": "https://view.folders.nl/105809/3626939/pages/03579c65-745a-40d4-aad7-3d29b6070bb5-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/ec8f0597-73b5-4e44-9de2-10f3b8e4bfe1-at600.jpg"
      },
      {
       "n": 24,
-      "image": "https://view.folders.nl/105809/3626939/pages/13c24ed5-9212-40ae-ace5-8d35ecd805dc-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/d4288ab1-a946-4515-b667-6295ff289af3-at600.jpg"
      },
      {
       "n": 25,
-      "image": "https://view.folders.nl/105809/3626939/pages/61d1c398-be29-4f30-a1a8-3fb5371b0597-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/fd5a5414-1a2a-4f54-a11a-d4704966cc95-at600.jpg"
      },
      {
       "n": 26,
-      "image": "https://view.folders.nl/105809/3626939/pages/39f68318-8464-40ec-80a7-7fd97f95406a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/59c1d6ee-e1ee-474c-8e9b-89956b9b8312-at600.jpg"
      },
      {
       "n": 27,
-      "image": "https://view.folders.nl/105809/3626939/pages/e820c025-1ac3-4e29-b926-044024b607ca-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/fad268b7-51df-4d9e-8379-7fe56795e03b-at600.jpg"
      },
      {
       "n": 28,
-      "image": "https://view.folders.nl/105809/3626939/pages/3aef894c-0a53-4f6a-9a51-160618c95c68-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/5bcaaf31-f4eb-4e16-82a7-a544352b679b-at600.jpg"
      },
      {
       "n": 29,
-      "image": "https://view.folders.nl/105809/3626939/pages/02f9fc25-edf4-4a56-b4b8-12259730c96c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/d1ee1150-0659-4b7b-b6e6-e1672604501b-at600.jpg"
      },
      {
       "n": 30,
-      "image": "https://view.folders.nl/105809/3626939/pages/09720e5c-a00f-47e4-a953-d8ab542bca83-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/4bc728e9-1752-4af0-a172-2f88358f13f9-at600.jpg"
      },
      {
       "n": 31,
-      "image": "https://view.folders.nl/105809/3626939/pages/3f4c7f17-edb3-42dd-bd55-3e3ef048fdd9-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/3816c1e7-7ea9-4e2f-a66b-51fb8bd6193e-at600.jpg"
      },
      {
       "n": 32,
-      "image": "https://view.folders.nl/105809/3626939/pages/1800b496-b9db-4083-b50e-eb7d729bae15-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/aa257538-45d0-408b-83e6-7d9445013e4f-at600.jpg"
      },
      {
       "n": 33,
-      "image": "https://view.folders.nl/105809/3626939/pages/32f71ddd-9c8f-478c-8903-a5f292a301a0-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/f0387b04-22f6-4daf-8fea-c2c9e660ec16-at600.jpg"
      },
      {
       "n": 34,
-      "image": "https://view.folders.nl/105809/3626939/pages/e9d0adac-9839-4783-884c-94387511fc7a-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/868c330a-998e-4ded-9bb7-2a66411013f0-at600.jpg"
      },
      {
       "n": 35,
-      "image": "https://view.folders.nl/105809/3626939/pages/0953a92c-1271-44f5-b060-e5b45c36326c-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/9e36b0fe-c683-45e4-b4ca-b71da2d139d4-at600.jpg"
      },
      {
       "n": 36,
-      "image": "https://view.folders.nl/105809/3626939/pages/efd93edc-dad3-4931-a4b7-ca9c4f6a365d-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/26757dd6-12c7-4a99-87ec-6aade218bdae-at600.jpg"
      },
      {
       "n": 37,
-      "image": "https://view.folders.nl/105809/3626939/pages/272bdaa5-0093-4cc0-855c-cb1c0b8c8564-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/4b124047-0f8d-4898-b164-043c4acfe6b0-at600.jpg"
      },
      {
       "n": 38,
-      "image": "https://view.folders.nl/105809/3626939/pages/3367a348-bcd5-47c8-a417-e21ee39ba1dd-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/8f337461-0bc8-4956-a25e-3c679147a768-at600.jpg"
      },
      {
       "n": 39,
-      "image": "https://view.folders.nl/105809/3626939/pages/7dea3fcb-06a0-4f00-b90d-785548103000-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/d0d05532-d785-4ce2-9d59-7c59c453a64f-at600.jpg"
      },
      {
       "n": 40,
-      "image": "https://view.folders.nl/105809/3626939/pages/5c3b7a02-1f50-4e5b-acd3-99741386b571-at600.jpg"
+      "image": "https://view.folders.nl/105809/3626939/pages/29dfb54b-3e0e-4399-928a-f705b5e1b6c5-at600.jpg"
      }
     ]
    }
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "Mora mix of grootverpakking Pak ca. 28 - 52 stuks.",
@@ -1389,8 +1689,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "SPAR verse sappen of",
@@ -1605,8 +1905,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "Johma",
@@ -1814,8 +2114,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
-   "fetchedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
+   "fetchedAt": "2026-12-25T12:07:51.453Z",
    "offers": [
     {
      "title": "VERKRIJGBAARN",
@@ -2060,14 +2360,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-24T12:21:34.896Z",
+   "checkedAt": "2026-12-25T12:07:51.453Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
