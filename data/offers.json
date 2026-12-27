@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T11:37:44.164Z",
+ "updatedAt": "2026-12-27T11:44:09.553Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "Droog",
@@ -363,8 +363,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "Tapas, spreads of dips",
@@ -677,9 +677,10 @@
    }
   },
   "vomar": {
-   "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
+   "status": "stale",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
    "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "error": "no folder found at https://view.folders.nl/vomar",
    "offers": [
     {
      "title": "Pak of fles 1 liter.",
@@ -1417,8 +1418,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "Mora mix of grootverpakking Pak ca. 28 - 52 stuks.",
@@ -1689,8 +1690,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "SPAR verse sappen of",
@@ -1905,8 +1906,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "Johma",
@@ -2114,8 +2115,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
-   "fetchedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
+   "fetchedAt": "2026-12-27T11:44:09.553Z",
    "offers": [
     {
      "title": "VERKRIJGBAARN",
@@ -2360,14 +2361,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-26T11:37:44.164Z",
+   "checkedAt": "2026-12-27T11:44:09.553Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
