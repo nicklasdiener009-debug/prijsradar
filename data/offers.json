@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T13:27:43.454Z",
+ "updatedAt": "2026-12-30T12:46:14.589Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
      "title": "Droog",
@@ -363,8 +363,8 @@
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
      "title": "Tapas, spreads of dips",
@@ -678,8 +678,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
      "title": "DIEPVRIES",
@@ -1272,8 +1272,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [],
    "folder": {
     "url": "https://view.publitas.com/dekamarkt/aanbiedingen-week-1-2027/page/1",
@@ -1395,224 +1395,122 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
-     "title": "SPAR verse sappen of",
-     "mechanism": "37% korting",
-     "page": 4,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/4"
-    },
-    {
-     "title": "SPAR appelsap of",
-     "mechanism": "Halve prijs",
-     "page": 6,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/6"
-    },
-    {
-     "title": "Versgebakken brood",
-     "mechanism": "41% korting",
-     "page": 6,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/6"
-    },
-    {
-     "title": "Clipper of Zonnatura",
-     "mechanism": "Halve prijs",
-     "price": 3.99,
-     "page": 8,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/8"
-    },
-    {
-     "title": "Lindt",
-     "mechanism": "43% korting",
-     "size": "alle tabletten 100 gram",
-     "page": 8,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/8"
-    },
-    {
-     "title": "SPAR FoodClub gerookte zalm- of",
-     "mechanism": "35% korting",
-     "price": 7.75,
-     "page": 9,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/9"
-    },
-    {
-     "title": "Combineer rucola, zalm,",
-     "mechanism": "41% korting",
-     "page": 9,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/9"
-    },
-    {
-     "title": "Noordse garnalen of",
-     "mechanism": "36% korting",
-     "page": 9,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/9"
-    },
-    {
-     "title": "Maggi jus",
-     "mechanism": "50% korting",
-     "price": 1.69,
-     "size": "alle zakjes 18/29 gram",
-     "page": 10,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/10"
-    },
-    {
-     "title": "Cáceres of Zensa",
-     "mechanism": "61% korting",
-     "page": 12,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/12"
-    },
-    {
-     "title": "Dr. Oetker Bistro, mini",
-     "mechanism": "Halve prijs",
-     "page": 12,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/12"
-    },
-    {
-     "title": "Viennetta of",
-     "mechanism": "Gratis",
-     "page": 13,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/13"
-    },
-    {
-     "title": "Melkan tiramisu",
-     "mechanism": "33% korting",
-     "size": "bak 500 gram",
-     "page": 14,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/14"
-    },
-    {
-     "title": "Melkan crème brûlée",
-     "mechanism": "Op=op",
-     "price": 5.49,
-     "size": "pak 2 potjes",
-     "page": 14,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/14"
-    },
-    {
-     "title": "Duyvis borrel- of",
+     "title": "SPAR kipschnitzels- of",
      "mechanism": "39% korting",
-     "page": 15,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/15"
+     "page": 6,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/6"
     },
     {
-     "title": "Doritos, Lay’s Flat of Max",
-     "mechanism": "37% korting",
-     "size": "alle zakken 170/200 gram",
-     "page": 16,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/16"
+     "title": "Arla protein",
+     "mechanism": "Gratis",
+     "size": "200 gram of 250 ml",
+     "page": 7,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/7"
     },
     {
-     "title": "San Pellegrino",
-     "mechanism": "36% korting",
-     "size": "blik 330 ml of fles 1 liter",
-     "page": 16,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/16"
+     "title": "Wasa",
+     "mechanism": "70% korting",
+     "size": "alle pakken 111/300 gram",
+     "page": 7,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/7"
     },
     {
-     "title": "Haribo of Maoam",
-     "mechanism": "34% korting",
-     "size": "alle zakken 160/250 gram",
-     "page": 17,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/17"
+     "title": "Melkunie yoghurt",
+     "mechanism": "44% korting",
+     "size": "alle pakken 1 liter",
+     "page": 7,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/7"
     },
     {
-     "title": "M&M’s of Maltesers",
-     "mechanism": "40% korting",
-     "size": "alle stazakken 135/200 gram",
-     "page": 17,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/17"
+     "title": "SPAR ham kaas croissant,",
+     "mechanism": "63% korting",
+     "page": 8,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/8"
     },
     {
-     "title": "DECEMBER",
-     "mechanism": "49% korting",
-     "page": 18,
-     "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/18"
+     "title": "Starbucks ijskoffie",
+     "mechanism": "51% korting",
+     "page": 10,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/10"
+    },
+    {
+     "title": "Cote d’Or",
+     "mechanism": "45% korting",
+     "size": "alle repen 180/200 gram of",
+     "page": 11,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/11"
+    },
+    {
+     "title": "Slimpie",
+     "mechanism": "35% korting",
+     "price": 5.7,
+     "size": "alle flessen 650 ml",
+     "page": 11,
+     "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/11"
     }
    ],
    "folder": {
-    "url": "https://view.publitas.com/spar/spar-folder-wk20265152/page/1",
+    "url": "https://view.publitas.com/spar/spar-folder-wk20265301/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://view.publitas.com/237/3617360/pages/cf1500f4-ec17-4bba-8fe1-b4e86e5a5954-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/3632dde2-3a34-4337-b3d3-a18e76de4818-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://view.publitas.com/237/3617360/pages/9b269547-6f4d-412a-b7e9-c63639f6621d-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/d031203a-634c-49ce-8bcf-e9ba2f72c8c1-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://view.publitas.com/237/3617360/pages/b28403f7-8c1d-4f7b-919c-4034fe538c7b-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/1da7dce2-447b-484c-9177-7de9ce5b15a4-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://view.publitas.com/237/3617360/pages/decaad6c-6bc1-444a-873b-910a14b910a4-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/2e1c45b7-6336-414e-8c97-c64b0cdde601-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://view.publitas.com/237/3617360/pages/eae88058-3c23-4b49-823b-de8fec4bc8d7-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/eb40e2c0-be59-4ef8-b9dd-71f09794f57f-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://view.publitas.com/237/3617360/pages/c32a0138-9d3f-4aaa-aec2-ff33bc337c55-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/b00cf498-28b9-489e-b38e-ab07c8b63bc5-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://view.publitas.com/237/3617360/pages/821a09ac-adc3-458c-b22e-a9d4c35394cb-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/beed94c2-8e1f-46f1-ba7f-c963aac17315-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://view.publitas.com/237/3617360/pages/f3ee60a7-8b0c-46d9-a23e-2f3e758dfe7d-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/d0af2ddd-ac11-4278-ac0a-8c12179423e5-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://view.publitas.com/237/3617360/pages/bdfbb5e0-6a14-46e0-88f3-82e1f1d533b9-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/3a5e41ed-6a95-4d40-93b9-7f732849cdef-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://view.publitas.com/237/3617360/pages/27395229-13af-4196-85f4-4c50b6c015e5-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/e6442982-4423-4caf-a53a-4b3bb9fe2aa3-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://view.publitas.com/237/3617360/pages/20fed303-a9a9-47e5-9732-54d30627de89-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/6e3fb8e0-a93e-4f99-963e-5dcdfa5e4888-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://view.publitas.com/237/3617360/pages/49fe8950-8cdd-4377-9427-a3e1ce72ecd6-at600.jpg"
-     },
-     {
-      "n": 13,
-      "image": "https://view.publitas.com/237/3617360/pages/f1e20d0f-0964-4f61-8255-db9303856b60-at600.jpg"
-     },
-     {
-      "n": 14,
-      "image": "https://view.publitas.com/237/3617360/pages/3c6f740e-3053-4e7d-a2ac-6fdf2147dab8-at600.jpg"
-     },
-     {
-      "n": 15,
-      "image": "https://view.publitas.com/237/3617360/pages/e99a0a51-056b-460c-8bb6-7815e4d9c845-at600.jpg"
-     },
-     {
-      "n": 16,
-      "image": "https://view.publitas.com/237/3617360/pages/45610dc9-2b52-467e-ac34-374939fafa82-at600.jpg"
-     },
-     {
-      "n": 17,
-      "image": "https://view.publitas.com/237/3617360/pages/69804bad-257c-49cd-9645-b773e3bf0ef0-at600.jpg"
-     },
-     {
-      "n": 18,
-      "image": "https://view.publitas.com/237/3617360/pages/7bca602a-2003-4c5d-8fd4-7f387de6a292-at600.jpg"
+      "image": "https://view.publitas.com/237/3650842/pages/cd05b32a-7ff5-40af-85fc-4403505e6034-at600.jpg"
      }
     ]
    }
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
      "title": "Johma",
@@ -1820,8 +1718,8 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
-   "fetchedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
+   "fetchedAt": "2026-12-30T12:46:14.589Z",
    "offers": [
     {
      "title": "VERKRIJGBAARN",
@@ -2066,14 +1964,14 @@
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-29T13:27:43.454Z",
+   "checkedAt": "2026-12-30T12:46:14.589Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
