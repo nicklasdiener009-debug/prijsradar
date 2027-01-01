@@ -1,370 +1,246 @@
 {
- "updatedAt": "2026-12-31T13:00:07.926Z",
+ "updatedAt": "2027-01-01T13:35:34.399Z",
  "chains": {
   "ah": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
-     "title": "Droog",
-     "mechanism": "10% korting",
-     "price": 13.99,
-     "size": "10 stuks",
-     "page": 1,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/1"
+     "title": "AH Snoepgroente",
+     "mechanism": "Gratis",
+     "size": "tomaat 500 gram",
+     "page": 3,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/3"
     },
     {
-     "title": "AH Excellent mix",
-     "mechanism": "Op=op",
-     "page": 6,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/6"
+     "title": "Diepvries",
+     "mechanism": "Gratis",
+     "page": 3,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/3"
     },
     {
-     "title": "AH Excellent",
-     "mechanism": "25% korting",
-     "page": 6,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/6"
+     "title": "Vers uit onze oven",
+     "mechanism": "Gratis",
+     "page": 4,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/4"
     },
     {
-     "title": "AH Gerookte",
-     "mechanism": "50% korting",
-     "size": "zalmsnippers 200 gram",
-     "page": 9,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/9"
+     "title": "Mijn Bonus Box.",
+     "mechanism": "Gratis",
+     "page": 5,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/5"
     },
     {
      "title": "Activeren",
-     "mechanism": "1+1 gratis",
+     "mechanism": "Gratis",
+     "page": 5,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/5"
+    },
+    {
+     "title": "De actieprijs is 3.89",
+     "mechanism": "Gratis",
+     "page": 8,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/8"
+    },
+    {
+     "title": "Parodontax en",
+     "mechanism": "Gratis",
      "page": 10,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/10"
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/10"
     },
     {
-     "title": "Droog",
+     "title": "AH Rundergehakt 500 gram",
      "mechanism": "25% korting",
-     "page": 11,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/11"
-    },
-    {
-     "title": "Civa",
-     "mechanism": "Op=op",
+     "price": 5.49,
      "page": 12,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/12"
     },
     {
-     "title": "AH Excellent",
-     "mechanism": "Op=op",
-     "page": 12,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
+     "title": "AH Liefde & Passie",
+     "mechanism": "52% korting",
+     "price": 1.49,
+     "page": 14,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/14"
     },
     {
-     "title": "Droog",
-     "mechanism": "Van 6,99 voor 6,29",
-     "price": 6.29,
-     "was": 6.99,
-     "page": 12,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/12"
-    },
-    {
-     "title": "Birra Moretti of Desperados",
+     "title": "Philadelphia",
      "mechanism": "25% korting",
-     "page": 13,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/13"
+     "page": 14,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/14"
     },
     {
-     "title": "Royal Club tonic",
-     "mechanism": "60% korting",
-     "page": 15,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/15"
-    },
-    {
-     "title": "AH Hyacint of",
-     "mechanism": "Op=op",
-     "price": 7.99,
-     "size": "blauwe druifjes in pot",
-     "page": 18,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/18"
-    },
-    {
-     "title": "AH Goudreinette appels",
-     "mechanism": "35% korting",
-     "page": 20,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/20"
-    },
-    {
-     "title": "Knolselderij",
-     "mechanism": "25% korting",
-     "page": 20,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/20"
-    },
-    {
-     "title": "De actieprijs is 0.89",
-     "mechanism": "40% korting",
-     "page": 22,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/22"
-    },
-    {
-     "title": "De actieprijs is 2.99",
-     "mechanism": "Gratis",
-     "page": 25,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/25"
-    },
-    {
-     "title": "Verse pasta's",
-     "mechanism": "1+1 gratis",
-     "page": 30,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/30"
-    },
-    {
-     "title": "Celebrations",
-     "mechanism": "25% korting",
-     "page": 32,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/32"
-    },
-    {
-     "title": "Sport repen",
-     "mechanism": "25% korting",
-     "page": 32,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/32"
-    },
-    {
-     "title": "Senseo en L'OR*",
+     "title": "De Zaanse Hoeve",
      "mechanism": "Halve prijs",
-     "page": 33,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/33"
+     "price": 0.89,
+     "page": 15,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/15"
     },
     {
-     "title": "Quickwash en",
-     "mechanism": "1+1 gratis",
-     "page": 35,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/35"
+     "title": "Tromp & Rueb",
+     "mechanism": "2e halve prijs",
+     "page": 15,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/15"
     },
     {
-     "title": "PEFC-gerecycled",
+     "title": "Gum potten",
+     "mechanism": "30% korting",
+     "size": "t/m 75 stuks",
+     "page": 16,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/16"
+    },
+    {
+     "title": "Droog",
+     "mechanism": "30% korting",
+     "page": 17,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/17"
+    },
+    {
+     "title": "AH Tulpenmix of seizoensmix medium",
+     "mechanism": "65% korting",
+     "page": 18,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/18"
+    },
+    {
+     "title": "Blue Home",
+     "mechanism": "Op=op",
+     "price": 39.99,
+     "page": 19,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/19"
+    },
+    {
+     "title": "Hometrainer",
      "mechanism": "Gratis",
-     "page": 36,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/36"
+     "page": 19,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/19"
     },
     {
-     "title": "De actieprijs",
-     "mechanism": "50% korting",
-     "page": 39,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
+     "title": "De adviesprijs is de door de leverancier aanbevolen verkoopprijs.",
+     "mechanism": "Op=op",
+     "page": 19,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/19"
     },
     {
-     "title": "De actieprijs is 1.99",
-     "mechanism": "50% korting",
-     "page": 39,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
+     "title": "L AGER",
+     "mechanism": "Op=op",
+     "page": 19,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/19"
     },
     {
-     "title": "Tony's",
-     "mechanism": "50% korting",
-     "page": 39,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/39"
-    },
-    {
-     "title": "De actieprijs is 2.49",
-     "mechanism": "50% korting",
-     "page": 40,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
-    },
-    {
-     "title": "De actieprijs is 1.34",
-     "mechanism": "50% korting",
-     "page": 40,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
-    },
-    {
-     "title": "Iglo Chicken Shop",
-     "mechanism": "50% korting",
-     "page": 40,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
-    },
-    {
-     "title": "Limoncello Spritz",
-     "mechanism": "50% korting",
-     "size": "750 ml",
-     "page": 40,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/40"
-    },
-    {
-     "title": "Plug-in thuisbatterij",
+     "title": "Geschikt voor",
      "mechanism": "Gratis",
-     "page": 41,
-     "url": "https://folder.ah.nl/bonus-week-53-2026/page/41"
+     "page": 20,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/20"
+    },
+    {
+     "title": "Ook verkrijgba a",
+     "mechanism": "Gratis",
+     "page": 21,
+     "url": "https://folder.ah.nl/bonus-week-1-2027/page/21"
     }
    ],
    "folder": {
-    "url": "https://folder.ah.nl/bonus-week-53-2026/page/1",
+    "url": "https://folder.ah.nl/bonus-week-1-2027/page/1",
     "pages": [
      {
       "n": 1,
-      "image": "https://folder.ah.nl/15958/3643085/pages/e849f906-8bf7-43c6-a2b1-122186e2ba6e-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/269974e8-80fd-4898-a14f-1a80b3229006-at600.jpg"
      },
      {
       "n": 2,
-      "image": "https://folder.ah.nl/15958/3643085/pages/b35fa948-1d48-402e-9470-720e7f91b76e-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/4ee35026-83c7-43d2-83b1-4ce746f3e7ed-at600.jpg"
      },
      {
       "n": 3,
-      "image": "https://folder.ah.nl/15958/3643085/pages/e7f6ee7e-bb26-48cf-bece-be61a311c407-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/65506fac-ae51-4cc8-92b5-2dcd4c0d6836-at600.jpg"
      },
      {
       "n": 4,
-      "image": "https://folder.ah.nl/15958/3643085/pages/aaa783cb-d5a8-4f82-a22b-08db6b14022b-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/0603e6fe-10c5-4b79-8739-975d722182ae-at600.jpg"
      },
      {
       "n": 5,
-      "image": "https://folder.ah.nl/15958/3643085/pages/3b28f3c4-9e80-4aae-afa6-cb64b29b61d1-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/de12c783-677e-47c7-86c7-cc553043facc-at600.jpg"
      },
      {
       "n": 6,
-      "image": "https://folder.ah.nl/15958/3643085/pages/174df2fd-042f-4720-abae-239e3bbb5977-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/f2b928c1-34f6-49c4-af5b-67d2a0b5c62b-at600.jpg"
      },
      {
       "n": 7,
-      "image": "https://folder.ah.nl/15958/3643085/pages/85065244-8bfe-4f7b-b1d1-8b74d4ab8d14-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/a0afb59c-2356-40a7-98b4-2510d56b3419-at600.jpg"
      },
      {
       "n": 8,
-      "image": "https://folder.ah.nl/15958/3643085/pages/620b9893-9b94-440b-8ab6-848ea399245d-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/5fa42f73-4893-467b-a671-196a935ddc31-at600.jpg"
      },
      {
       "n": 9,
-      "image": "https://folder.ah.nl/15958/3643085/pages/a1347750-71fd-4c7b-adbb-2d4cb906464f-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/2113795d-a511-41cc-8c9f-6d147d9f77d9-at600.jpg"
      },
      {
       "n": 10,
-      "image": "https://folder.ah.nl/15958/3643085/pages/a0677ab7-efc7-4313-b822-952d7dd42221-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/6b149472-4c6c-4696-94e5-e257ab4c309b-at600.jpg"
      },
      {
       "n": 11,
-      "image": "https://folder.ah.nl/15958/3643085/pages/e1c67deb-5fd8-4b0b-b8ef-7db5dfc7e309-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/dc4edce8-c62c-467d-afc4-246aaec2d8f3-at600.jpg"
      },
      {
       "n": 12,
-      "image": "https://folder.ah.nl/15958/3643085/pages/6446479a-561d-47a9-a77b-e26716ccc778-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/668e0610-ac56-4835-85af-d3ce1da22d00-at600.jpg"
      },
      {
       "n": 13,
-      "image": "https://folder.ah.nl/15958/3643085/pages/bc5b80a0-ed3c-4b99-bf68-2d0df9d173b7-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/595ccfab-1313-491c-801d-eb51674ac2af-at600.jpg"
      },
      {
       "n": 14,
-      "image": "https://folder.ah.nl/15958/3643085/pages/f10929cf-68a0-4cec-beaf-086497df9119-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/a8ce8f9d-de45-4fa4-a6d1-1838b48a8693-at600.jpg"
      },
      {
       "n": 15,
-      "image": "https://folder.ah.nl/15958/3643085/pages/77d34f4a-192d-4204-ace2-595c4c010416-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/c56f17d5-9732-4e23-96e2-9e0519df5bcc-at600.jpg"
      },
      {
       "n": 16,
-      "image": "https://folder.ah.nl/15958/3643085/pages/dc28e5ae-3984-40e7-8f72-7854a4cb5b4b-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/8de38229-d063-435d-95a2-6212f251da4e-at600.jpg"
      },
      {
       "n": 17,
-      "image": "https://folder.ah.nl/15958/3643085/pages/926b3c4e-d86f-4c5c-9acd-d3feb976ab25-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/a63a0a9c-105c-4f7b-9fd1-4839d690c7e6-at600.jpg"
      },
      {
       "n": 18,
-      "image": "https://folder.ah.nl/15958/3643085/pages/d5325d67-af2c-4ea9-b1bb-7a95587466c2-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/621bd018-5dc2-4322-b049-8ece273d6c81-at600.jpg"
      },
      {
       "n": 19,
-      "image": "https://folder.ah.nl/15958/3643085/pages/a1b63728-f077-479e-afef-c9984da00810-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/557ea4df-dd2c-4d35-a390-18bf8f1b10c8-at600.jpg"
      },
      {
       "n": 20,
-      "image": "https://folder.ah.nl/15958/3643085/pages/865fc207-ba50-4977-8473-56c591ff6d26-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/afba403d-13cd-4b45-b67e-e5642263e628-at600.jpg"
      },
      {
       "n": 21,
-      "image": "https://folder.ah.nl/15958/3643085/pages/bc2e748b-c323-482a-bdbd-6a47362e8dc3-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/0fb7f56f-08d4-4b0a-9f19-c520ce303a88-at600.jpg"
      },
      {
       "n": 22,
-      "image": "https://folder.ah.nl/15958/3643085/pages/6b577c3f-c398-44df-9855-f7f6006ced8a-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/524c87e7-26a3-4cc1-8272-bba8d5075419-at600.jpg"
      },
      {
       "n": 23,
-      "image": "https://folder.ah.nl/15958/3643085/pages/44bc59c9-da40-4c40-9512-7e00c82096d7-at600.jpg"
-     },
-     {
-      "n": 24,
-      "image": "https://folder.ah.nl/15958/3643085/pages/f221951f-47ef-49f5-bffb-486de34746b7-at600.jpg"
-     },
-     {
-      "n": 25,
-      "image": "https://folder.ah.nl/15958/3643085/pages/18b5effb-b204-4f79-9c32-03b27a9c20e1-at600.jpg"
-     },
-     {
-      "n": 26,
-      "image": "https://folder.ah.nl/15958/3643085/pages/17f5d8f8-c38c-4607-a524-e6a68691500e-at600.jpg"
-     },
-     {
-      "n": 27,
-      "image": "https://folder.ah.nl/15958/3643085/pages/3ecca661-582f-4082-8064-5ac022452c9b-at600.jpg"
-     },
-     {
-      "n": 28,
-      "image": "https://folder.ah.nl/15958/3643085/pages/dbb09086-0535-4c52-a78f-5f24fa7c1c94-at600.jpg"
-     },
-     {
-      "n": 29,
-      "image": "https://folder.ah.nl/15958/3643085/pages/2aa34bc6-9d99-45e9-b2fd-3cea43e56f0e-at600.jpg"
-     },
-     {
-      "n": 30,
-      "image": "https://folder.ah.nl/15958/3643085/pages/1132e8c7-38d7-4ec2-afe7-65e355638e58-at600.jpg"
-     },
-     {
-      "n": 31,
-      "image": "https://folder.ah.nl/15958/3643085/pages/c593e39f-4eee-4115-9c49-445443bdec89-at600.jpg"
-     },
-     {
-      "n": 32,
-      "image": "https://folder.ah.nl/15958/3643085/pages/ad93d87c-bb03-4a10-9f14-bd5ab67cd72f-at600.jpg"
-     },
-     {
-      "n": 33,
-      "image": "https://folder.ah.nl/15958/3643085/pages/28ebe657-1acd-4fe6-ac4c-c3d240f8b373-at600.jpg"
-     },
-     {
-      "n": 34,
-      "image": "https://folder.ah.nl/15958/3643085/pages/7d4feea2-51dd-4976-ad81-9b47014d2061-at600.jpg"
-     },
-     {
-      "n": 35,
-      "image": "https://folder.ah.nl/15958/3643085/pages/9072ca78-f004-46fe-837a-67d18ec07b3a-at600.jpg"
-     },
-     {
-      "n": 36,
-      "image": "https://folder.ah.nl/15958/3643085/pages/7f2cdabf-2fcd-43aa-bda7-9e6f4ce085a3-at600.jpg"
-     },
-     {
-      "n": 37,
-      "image": "https://folder.ah.nl/15958/3643085/pages/5b091fdc-ed26-4ccb-9e4f-f96c8146db04-at600.jpg"
-     },
-     {
-      "n": 38,
-      "image": "https://folder.ah.nl/15958/3643085/pages/2cbebc9b-0b5e-435a-a473-8850141f0927-at600.jpg"
-     },
-     {
-      "n": 39,
-      "image": "https://folder.ah.nl/15958/3643085/pages/e34b9a86-32dc-4ba2-b6cb-7a0070afb8af-at600.jpg"
-     },
-     {
-      "n": 40,
-      "image": "https://folder.ah.nl/15958/3643085/pages/b0b341d8-6588-47ba-9a39-cdd0ca68d0ff-at600.jpg"
+      "image": "https://folder.ah.nl/15958/3645655/pages/f5fe933d-5fd4-4d7c-ad0e-e042a5edbecc-at600.jpg"
      }
     ]
    }
   },
   "jumbo": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
      "title": "LET O",
@@ -693,8 +569,8 @@
   },
   "vomar": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
      "title": "DIEPVRIES",
@@ -1287,8 +1163,8 @@
   },
   "dekamarkt": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [],
    "folder": {
     "url": "https://view.publitas.com/dekamarkt/aanbiedingen-week-1-2027/page/1",
@@ -1410,8 +1286,8 @@
   },
   "spar": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
      "title": "SPAR kipschnitzels- of",
@@ -1524,8 +1400,8 @@
   },
   "hoogvliet": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
      "title": "Johma",
@@ -1733,215 +1609,215 @@
   },
   "ekoplaza": {
    "status": "ok",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
-   "fetchedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
+   "fetchedAt": "2027-01-01T13:35:34.399Z",
    "offers": [
     {
      "title": "Tartex",
      "mechanism": "Nu 1.53",
      "page": 3,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/3"
     },
     {
      "title": "Isola Bio",
      "mechanism": "Nu 4.39",
      "page": 3,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/3"
     },
     {
      "title": "Allos",
      "mechanism": "Nu 9.98",
      "page": 4,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/4"
     },
     {
      "title": "De Rit",
      "mechanism": "Nu 7.58",
      "page": 4,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/4"
     },
     {
      "title": "De Rit",
      "mechanism": "Nu 2.21",
      "page": 4,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/4"
     },
     {
      "title": "Actieprijs per kg 20.90",
      "mechanism": "15% korting",
      "page": 5,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/5"
     },
     {
      "title": "Actieprijs per kg 38.90",
      "mechanism": "Nu 3.89",
      "page": 5,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/5"
     },
     {
      "title": "Actieprijs per kg 23.90",
      "mechanism": "15% korting",
      "page": 5,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/5"
     },
     {
      "title": "Rauw Power",
      "mechanism": "Nu 1.75",
      "page": 7,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/7"
     },
     {
      "title": "Ekoplaza",
      "mechanism": "20% korting",
      "page": 7,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/7"
     },
     {
      "title": "Nuts & Berries",
      "mechanism": "20% korting",
      "page": 10,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/10"
     },
     {
      "title": "Banaan met",
      "mechanism": "Nu 4.94",
      "page": 10,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/10"
     },
     {
      "title": "Biobim",
      "mechanism": "Nu 7.18",
      "page": 12,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/12"
     },
     {
      "title": "Lavera",
      "mechanism": "20% korting",
      "page": 13,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/13"
     },
     {
      "title": "Arkocaps",
      "mechanism": "Nu 13.98",
      "page": 13,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/13"
     },
     {
      "title": "Lichtweiss",
      "mechanism": "Gratis",
      "page": 14,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/14"
     },
     {
      "title": "Sonnenschliff",
      "mechanism": "Gratis",
      "page": 15,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/15"
     },
     {
      "title": "Phare d’Eckmühl",
      "mechanism": "25% korting",
      "page": 16,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/16"
     },
     {
      "title": "Marqt",
      "mechanism": "15% korting",
      "page": 16,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/16"
     },
     {
      "title": "KRUPUK OF MiNi",
      "mechanism": "Nu 8.20",
      "page": 16,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/16"
     },
     {
      "title": "Marqt",
      "mechanism": "10% korting",
      "page": 17,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/17"
     },
     {
      "title": "Harvest Moon",
      "mechanism": "15% korting",
      "page": 17,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/17"
     },
     {
      "title": "Florentin",
      "mechanism": "Nu 1.59",
      "page": 17,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/17"
     },
     {
      "title": "La Bio Idea",
      "mechanism": "25% korting",
      "page": 22,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/22"
     },
     {
      "title": "UC TiS",
      "mechanism": "25% korting",
      "page": 22,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/22"
     },
     {
      "title": "ORZO OF",
      "mechanism": "25% korting",
      "page": 22,
-     "validFrom": "2026-01-06",
-     "validUntil": "2026-01-12",
+     "validFrom": "2027-01-06",
+     "validUntil": "2027-01-12",
      "url": "https://view.publitas.com/ekoplaza/ekoplaza-folder-week-1-2027/page/22"
     }
    ],
@@ -2045,20 +1921,20 @@
       "image": "https://view.publitas.com/1270/3656606/pages/78fe03da-b3a4-4a00-bb1d-e8d9432e6d56-at600.jpg"
      }
     ],
-    "validFrom": "2026-01-06",
-    "validUntil": "2026-01-12"
+    "validFrom": "2027-01-06",
+    "validUntil": "2027-01-12"
    }
   },
   "dirk": {
    "status": "error",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/dirk-van-den-broek-supermarkten, https://view.publitas.com/dirk-vdbroek, https://view.folders.nl/dirk-van-den-broek",
    "offers": []
   },
   "plus": {
    "status": "error",
-   "checkedAt": "2026-12-31T13:00:07.926Z",
+   "checkedAt": "2027-01-01T13:35:34.399Z",
    "fetchedAt": null,
    "error": "no folder found at https://view.publitas.com/plus-supermarkten, https://view.publitas.com/plus-retail, https://view.folders.nl/plus",
    "offers": []
